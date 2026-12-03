@@ -61,7 +61,7 @@ const translations = {
     discover: "Explore the professional journey", heroLocation: "Baghdad, Iraq · Director of Al-Nukhba Center for Endocrinology & Diabetes",
     portraitCaption: "Medicine with knowledge and humanity", fellowshipShort: "Fellow of the Royal College", scrollLabel: "Discover more",
     aboutKicker: "ABOUT THE DOCTOR", aboutOverline: "Experience makes a difference",
-    aboutTitle: "Clinical knowledge,<br>with a human approach.",
+    aboutTitle: "Clinical knowledge,<br><em>with a human approach.</em>",
     aboutBody: "A specialist in endocrinology and diabetes, with a background in internal medicine, based in Baghdad. A member of the scientific committee and training faculty of the Arab Board, combining clinical practice with medical education and research.",
     viewJourney: "Explore the professional journey",
     quote: "A good doctor is not measured only by what they know, but by how they think and how they keep learning.",
