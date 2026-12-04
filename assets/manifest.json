@@ -1,6 +1,6 @@
 {
   "source_page": "https://mohammedaliweb.com/demo/doctor/",
-  "generated_at_utc": "2026-12-04T10:33:34Z",
+  "generated_at_utc": "2026-12-04T11:06:37Z",
   "assets": {
     "assets/fonts/rakkas-400-arabic.woff2": {
       "source": "https://mohammedaliweb.com/demo/doctor/assets/fonts/rakkas-400-arabic.woff2",
@@ -16,9 +16,9 @@
     },
     "assets/fonts.css": {
       "source": "https://mohammedaliweb.com/demo/doctor/assets/fonts.css",
-      "bytes": 4738,
-      "sha256": "137c962071248bbbff357e6c61e1d8293d99d7bb154e727ca311ae9db864840a",
-      "content_type": "text/css; charset=utf-8"
+      "bytes": 4691,
+      "sha256": "40ad51918161617ffd1cd85f4e38f63e130ece75179a7c6d71d6921605afb742",
+      "content_type": "text/css"
     },
     "img/fake-robe-cut.webp": {
       "source": "https://mohammedaliweb.com/demo/doctor/img/fake-robe-cut.webp",
@@ -30,61 +30,19 @@
       "source": "https://mohammedaliweb.com/demo/doctor/assets/gsap.min.js",
       "bytes": 72214,
       "sha256": "28033e449a31ebcc396e5be8b13b63152bf03094288fb5867034321927bce087",
-      "content_type": "application/javascript"
+      "content_type": "text/javascript"
     },
     "assets/ScrollTrigger.min.js": {
       "source": "https://mohammedaliweb.com/demo/doctor/assets/ScrollTrigger.min.js",
       "bytes": 43380,
       "sha256": "ad33c2df9ada8a663c2147357828f980d0b7ca731ef33eb3c6e4f327c3b2cda5",
-      "content_type": "application/javascript"
+      "content_type": "text/javascript"
     },
     "assets/lenis.min.js": {
       "source": "https://mohammedaliweb.com/demo/doctor/assets/lenis.min.js",
       "bytes": 13485,
       "sha256": "b2958f142f832f0d5e547cdef77e6fadfce16bea60982fc8bbf50395a2439df8",
-      "content_type": "application/javascript"
-    },
-    "assets/fonts/almarai-400-arabic.woff2": {
-      "source": "https://mohammedaliweb.com/demo/doctor/assets/fonts/almarai-400-arabic.woff2",
-      "bytes": 31672,
-      "sha256": "530903c9168cfc13d3ef363b71c042d5c887476c4454a91223309465ae89c87f",
-      "content_type": "font/woff2"
-    },
-    "assets/fonts/almarai-400-latin.woff2": {
-      "source": "https://mohammedaliweb.com/demo/doctor/assets/fonts/almarai-400-latin.woff2",
-      "bytes": 17468,
-      "sha256": "6f289856f002502ea9cc6aa85c2fd509f8aa6c3a17b5adf08f2ccc148cfeea4f",
-      "content_type": "font/woff2"
-    },
-    "assets/fonts/almarai-700-arabic.woff2": {
-      "source": "https://mohammedaliweb.com/demo/doctor/assets/fonts/almarai-700-arabic.woff2",
-      "bytes": 32912,
-      "sha256": "006fba6fe32a900c60f154cc9e2e142bf075078dc97a94715dd9f1f5d4e4421e",
-      "content_type": "font/woff2"
-    },
-    "assets/fonts/almarai-700-latin.woff2": {
-      "source": "https://mohammedaliweb.com/demo/doctor/assets/fonts/almarai-700-latin.woff2",
-      "bytes": 17392,
-      "sha256": "53706a39de7c9d9b74032b0af6549cf9809e3f98b343ea5b054a25e10b1c2e7a",
-      "content_type": "font/woff2"
-    },
-    "assets/fonts/almarai-800-arabic.woff2": {
-      "source": "https://mohammedaliweb.com/demo/doctor/assets/fonts/almarai-800-arabic.woff2",
-      "bytes": 33328,
-      "sha256": "7acac6ae3ea4d4eeb7c9b636856c46274f5904e02caff83a545d75ebb9754faf",
-      "content_type": "font/woff2"
-    },
-    "assets/fonts/almarai-800-latin.woff2": {
-      "source": "https://mohammedaliweb.com/demo/doctor/assets/fonts/almarai-800-latin.woff2",
-      "bytes": 19280,
-      "sha256": "7f9acc49f37d11319a44ecf80edb205f11cffddcb3013a0bbbc6af46dcf12b9c",
-      "content_type": "font/woff2"
-    },
-    "assets/fonts/rakkas-400-latin.woff2": {
-      "source": "https://mohammedaliweb.com/demo/doctor/assets/fonts/rakkas-400-latin.woff2",
-      "bytes": 18632,
-      "sha256": "74ec677ee65208a44c54118ff40710119b542a469d9c1ea0a376fdde7f9307f9",
-      "content_type": "font/woff2"
+      "content_type": "text/javascript"
     }
   }
 }
