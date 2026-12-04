@@ -19,9 +19,14 @@ A bilingual Arabic/English personal website for Dr. Essam Shaker, based on the p
 
 Contact details and profile information should be reconfirmed with the doctor before launch because Instagram posts and clinic arrangements can change.
 
-## Visual assets
+## Public Instagram content
 
-The hero uses the doctor's supplied portrait in transparent WebP format. The clinic section uses a prepared profile image in a modern dental-clinic setting. The clinical-focus gallery uses clearly labelled SVG diagrams, not patient case photographs or treatment outcomes. Replace these diagrams with doctor-approved clinical photographs only after publication consent.
+The clinic section embeds a public reel about explaining the treatment plan before beginning care. The selected clinical gallery embeds three original public posts from the doctor's account:
+- Endodontic retreatment for LL7 with broken-file retrieval (November 27, 2026).
+- Complex retreatment with a four-month follow-up (October 16, 2026).
+- Retrieval of three separated instruments using the Modified Tube Technique (June 5, 2026).
+
+The posts are embedded directly from Instagram; the site does not download, edit, or rehost patient-case photographs. Confirm the doctor's approval and any required patient publication consent before the site is launched publicly.
 
 ## Preview
 
