@@ -447,17 +447,32 @@ addEventListener("DOMContentLoaded",function(){
   fit(); (document.fonts ? document.fonts.ready : Promise.resolve()).then(fit); setTimeout(function(){ document.querySelectorAll('.fit').forEach(function(e){ e.classList.add('ok'); }); }, 1500);
   var rt; addEventListener('resize', function(){ clearTimeout(rt); rt = setTimeout(fit, 150); });
 
-  /* smooth scroll */
+  /* smooth scroll: Lenis runs on its own RAF so mouse-wheel input never depends on GSAP ticker */
   var lenis = null;
   if (!reduce && window.Lenis){
-    lenis = new Lenis({ duration: .9, easing: function(t){ return Math.min(1, 1.001 - Math.pow(2, -10 * t)); }, smoothWheel: true });
-    if (window.gsap){
-      lenis.on('scroll', ScrollTrigger.update);
-      gsap.ticker.add(function(t){ lenis.raf(t * 1000); });
-      gsap.ticker.lagSmoothing(0);
-    } else {
-      (function raf(t){ lenis.raf(t); requestAnimationFrame(raf); })(0);
+    try {
+      lenis = new Lenis({
+        duration: .9,
+        easing: function(t){ return Math.min(1, 1.001 - Math.pow(2, -10 * t)); },
+        smoothWheel: true,
+        syncTouch: false
+      });
+      window.__doctorPortfolioLenis = lenis;
+      lenis.on('scroll', function(){
+        if (window.ScrollTrigger) window.ScrollTrigger.update();
+      });
+      (function lenisFrame(time){
+        if (!lenis || lenis.isStopped) return;
+        lenis.raf(time);
+        requestAnimationFrame(lenisFrame);
+      })(performance.now());
+    } catch (scrollError) {
+      window.__doctorPortfolioLenis = null;
+      lenis = null;
+      console.warn('Smooth scrolling unavailable; using native page scrolling.', scrollError);
     }
+  } else {
+    window.__doctorPortfolioLenis = null;
   }
 
   /* Navigation is handled by an isolated script below so animation errors cannot disable it. */
