@@ -1,27 +1,31 @@
 # Dr. Essam Shaker — Professional Website
 
-A multi-page Arabic-first professional portfolio for Dr. Essam Shaker, with English language support.
+Arabic-first, English-supported multi-page portfolio for Dr. Essam Shaker.
 
 ## Pages
-- `index.html` — Home: concise introduction and navigation to all sections.
+- `index.html` — Original-style homepage with the doctor's introduction and directory of sections.
 - `about.html` — Professional profile, qualifications and memberships.
-- `treatments.html` — Areas of focus and treatment descriptions.
-- `cases.html` — Selected clinical cases linked to original Instagram posts.
-- `activities.html` — Professional memberships, lectures and scientific events.
 - `clinic.html` — Clinic approach and patient communication.
-- `contact.html` — Phone, WhatsApp and Baghdad clinic location.
+- `treatments.html` — Microscopic endodontics and clinical focus areas.
+- `cases.html` — Selected clinical cases and further clinical work.
+- `journey.html` — Professional practice, memberships and documented milestones.
+- `education.html` — Clinical education and educational posts.
+- `advanced.html` — Advanced endodontic cases.
+- `contact.html` — Contact numbers and Baghdad clinic location.
 
 ## Shared front-end
-- `assets/site.css` — Responsive design system, typography, cards and transitions.
-- `assets/site.js` — Mobile navigation, Arabic/English toggle, reveal effects and page transitions.
-- Existing local assets and fonts remain under `img/` and `assets/`.
+- `assets/theme.css` — Original website visual system, typography, colors and responsive layouts.
+- `assets/original-motion.js` — Original reveal, scroll and GSAP/ScrollTrigger effects, guarded for individual pages.
+- `assets/navigation.js` — Original mobile navigation behavior.
+- `assets/page-transition.js` — Cinematic blue transition between dedicated pages.
+- Existing original images, fonts and GSAP assets remain in `img/` and `assets/`.
 
-## Design principles
-- Each top-level subject has a dedicated page.
-- The homepage is an introduction and directory, not a long archive.
-- Clinical cases link to their original public posts.
-- Motion is restrained and respects reduced-motion preferences.
-- Contact details and professional claims should be reconfirmed by the doctor before public launch.
+## Design direction
+- Preserve the original homepage design, palette, typography and motion.
+- Keep each major section on its own dedicated page.
+- The only new visual effect carried over from the newer iteration is the cinematic page-to-page transition.
+- Respect reduced-motion preferences.
+- Clinical content links back to its public source posts where available.
 
 ## Deployment
 Hosted with GitHub Pages from the `main` branch.
