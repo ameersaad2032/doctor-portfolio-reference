@@ -1,6 +1,6 @@
 {
   "source_page": "https://mohammedaliweb.com/demo/doctor/",
-  "generated_at_utc": "2026-12-04T11:26:53Z",
+  "generated_at_utc": "2026-12-04T11:34:11Z",
   "assets": {
     "assets/fonts/rakkas-400-arabic.woff2": {
       "source": "https://mohammedaliweb.com/demo/doctor/assets/fonts/rakkas-400-arabic.woff2",
@@ -36,12 +36,6 @@
       "source": "https://mohammedaliweb.com/demo/doctor/assets/ScrollTrigger.min.js",
       "bytes": 43380,
       "sha256": "ad33c2df9ada8a663c2147357828f980d0b7ca731ef33eb3c6e4f327c3b2cda5",
-      "content_type": "text/javascript"
-    },
-    "assets/lenis.min.js": {
-      "source": "https://mohammedaliweb.com/demo/doctor/assets/lenis.min.js",
-      "bytes": 13485,
-      "sha256": "b2958f142f832f0d5e547cdef77e6fadfce16bea60982fc8bbf50395a2439df8",
       "content_type": "text/javascript"
     }
   }
