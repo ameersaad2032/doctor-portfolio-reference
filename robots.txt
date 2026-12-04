@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ameersaad2032.github.io/doctor-portfolio-reference/sitemap.xml
