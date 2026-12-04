@@ -67,3 +67,14 @@ Added a separate Advanced Endodontics section with six additional original Insta
 The post DYfdHM7jfYI was not added to the portfolio because its visible caption only identifies Vienna, Austria; it does not establish a course, conference or professional credential. The remaining Story Highlights and several older grid posts were not used because Instagram's login wall prevented verification of their contents.
 
 Deployment note: the advanced clinical portfolio update is included in `index.html`. A fresh Pages deployment was triggered after a transient duplicate-artifact issue in the prior Actions run.
+
+## Additional verified professional activity and recent clinical posts
+
+Added:
+- A dated November 29, 2025 lecture entry for **Separated Instrument Dilemma** at Al-Hurr Al-Riyahi Specialized Dental Center in Karbala, linked to the doctor's original Instagram post.
+- A historical November 2023 equipment milestone: a public dental-supplier announcement recorded installation of a Zumax OMS 2380 operating microscope at Al-Sarmad Dental & Cosmetic Clinic in Najaf. This is explicitly described as a historical equipment reference, not the current clinic location.
+- Two additional original clinical embeds in Advanced Endodontics:
+  - November 28, 2026: complex root canal obturation in one session using a dental microscope.
+  - November 21, 2026: endodontic retreatment for LL8 and LL7, with the caption noting adherence to protocol.
+
+The current contact section remains set to Al-Rawshan Building, Al-Jadriya, Baghdad, as stated in the doctor's more recent public posts. Older clinic references are not presented as current contact details.
