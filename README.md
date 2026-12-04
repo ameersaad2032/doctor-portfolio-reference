@@ -51,3 +51,5 @@ The extended clinical gallery embeds these additional public posts directly from
 - DcTr8IyDfuD — following the protocol and mimicking natural anatomy.
 
 The professional profile bio also lists B.D.S., M.Sc. Endodontics, and membership in the Iraqi Endodontic Society; these are reflected in the biography and timeline. The public post DYxxeu1jdfX announces a scientific day by the Iraqi Dental Association – Dhi Qar Branch, featuring Verti Prep Live Demo and Endo Live Demo on 30 May 2026, and is linked in the scientific activity timeline.
+
+The extended gallery uses lazy-loaded Instagram embeds and responsive card grids so the original public posts remain attributed to the doctor's account while limiting initial page loading.
