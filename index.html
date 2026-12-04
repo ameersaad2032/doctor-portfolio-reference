@@ -1,209 +1,557 @@
-<!doctype html>
-<html lang="ar" dir="rtl">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f4f3ee">
-  <meta name="description" content="الموقع الشخصي للدكتور أحمد علي الكناني، اختصاص دقيق في الغدد الصماء والسكري في بغداد.">
-  <title>د. أحمد علي الكناني — اختصاص دقيق غدد صماء وسكري</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-  <script defer src="script.js"></script>
+<html lang="ar" dir="rtl" class="lenis lenis-scrolling"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>د. أحمد علي الكناني — اختصاص دقيق غدد صماء وسكري</title>
+<meta name="description" content="د. أحمد علي الكناني — اختصاص دقيق غدد صماء وسكري، بغداد.">
+<meta name="theme-color" content="#ffffff">
+<meta name="robots" content="noindex, nofollow">
+
+<link rel="preload" href="https://mohammedaliweb.com/demo/doctor/assets/fonts/rakkas-400-arabic.woff2" as="font" type="font/woff2" crossorigin="">
+<link rel="preload" href="https://mohammedaliweb.com/demo/doctor/img/fake-suit-cut.webp" as="image" fetchpriority="high">
+<link href="https://mohammedaliweb.com/demo/doctor/assets/fonts.css" rel="stylesheet">
+<style>
+:root{--blue:#2445DC;--blue-d:#1A34B4;--ink:#0E1A4A;--mut:#5A6385;--line:#E3E7F1;--soft:#F2F4FA;--tint:#EEF2FD;--ease:cubic-bezier(.22,.8,.2,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+body{font-family:Almarai,system-ui,sans-serif;color:var(--ink);background:#fff;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block}
+.w{width:min(1328px,100% - 44px);margin-inline:auto}
+.rk{font-family:Rakkas,serif;font-weight:400}
+.fit{display:inline-block;white-space:nowrap;line-height:1;opacity:0;transition:opacity .6s var(--ease)}.fit.ok{opacity:1}
+.lbl{display:flex;align-items:center;gap:10px;color:var(--blue);font-weight:800;font-size:13px}
+.lbl:before{content:"";width:28px;height:2px;background:currentColor}
+.h2{font-size:clamp(30px,4.2vw,58px);font-weight:800;line-height:1.28;margin-top:12px}
+.sub{font-size:clamp(13.5px,1.25vw,17px);color:var(--mut);line-height:1.85}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:54px;padding:0 30px;border-radius:40px;font-weight:800;font-size:15.5px;transition:transform .4s var(--ease),background .3s,color .3s}
+.btn:hover{transform:translateY(-2px)}
+.btn-b{background:var(--blue);color:#fff}
+.btn-o{border:1.5px solid var(--line)}
+.ico{width:22px;height:22px;fill:currentColor}
+
+/* reveal */
+.rv{opacity:0;transform:translate3d(0,20px,0);transition:opacity .7s var(--ease),transform .7s var(--ease);transition-delay:var(--d,0s)}
+.rv.in{opacity:1;transform:none}
+.ln{display:block;overflow:hidden;padding-bottom:.08em}
+.ln>span{display:block;transform:translateY(105%);transition:transform 1s var(--ease);transition-delay:var(--d,0s)}
+.in .ln>span,.ln.in>span{transform:none}
+
+/* header */
+.hd{position:fixed;z-index:50;top:0;left:0;right:0;height:62px;display:flex;align-items:center;justify-content:space-between;padding:0 20px;transition:transform .5s var(--ease),background .3s,border-color .3s;border-bottom:1px solid transparent}
+.hd.solid{background:rgba(255,255,255,.88);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-color:var(--line)}
+.hd.hide{transform:translateY(-100%)}
+.hd .nm{font-size:14px;font-weight:800}
+.hd nav{display:none}
+.hd .bk{display:none}
+.mb{width:40px;height:40px;display:flex;flex-direction:column;justify-content:center;align-items:flex-end;gap:5px;background:none;border:0;cursor:pointer}
+.mb i{display:block;height:2px;width:22px;background:var(--ink);transition:transform .4s var(--ease),width .4s}
+.mb i+i{width:14px}
+.menu-open .mb i:first-child{transform:translateY(3.5px) rotate(45deg);width:22px}
+.menu-open .mb i+i{transform:translateY(-3.5px) rotate(-45deg);width:22px}
+.ov{position:fixed;inset:0;z-index:45;background:#fff;display:flex;flex-direction:column;justify-content:center;padding:0 28px;clip-path:inset(0 0 100% 0);transition:clip-path .7s var(--ease);pointer-events:none}
+.menu-open .ov{clip-path:inset(0);pointer-events:auto}
+.ov a{font-size:38px;font-weight:800;padding:8px 0;border-bottom:1px solid var(--line)}
+.ov a span{font-family:Rakkas;color:var(--blue);font-size:20px;margin-left:12px}
+.ov .btn{margin-top:30px;height:58px}
+
+/* hero */
+.hero{position:relative;height:100svh;min-height:640px;max-height:940px;overflow:hidden;background:radial-gradient(ellipse 75% 60% at 50% 38%,#fff 35%,#E9EDF4 100%)}
+.kick{position:absolute;z-index:1;top:92px;left:0;right:0;text-align:center;font-weight:800;font-size:15px;color:var(--blue)}
+.mast{position:absolute;z-index:1;top:124px;left:0;right:0;text-align:center}
+.mast h1{font-family:Rakkas;font-weight:400;color:var(--blue);line-height:1.1;clip-path:inset(0 0 -20% 0)}
+.mast h1 span{display:inline-block;transform:translateY(100%);animation:up 1.2s var(--ease) .15s forwards}
+.doc{position:absolute;z-index:2;left:50%;top:236px;height:calc(100% - 228px);width:auto;max-width:none;transform:translate(-50%,40px);opacity:0;animation:docin 1s var(--ease) .15s forwards;will-change:transform,opacity;filter:drop-shadow(0 30px 40px rgba(0,0,0,.16))}
+@keyframes up{to{transform:none}}
+@keyframes docin{to{transform:translate(-50%,0);opacity:1}}
+.shade{position:absolute;z-index:3;left:0;right:0;bottom:0;height:300px;background:linear-gradient(180deg,rgba(9,13,26,0),rgba(9,13,26,.75) 55%,rgba(9,13,26,.95))}
+.hinfo{position:absolute;z-index:4;left:20px;right:20px;bottom:calc(22px + env(safe-area-inset-bottom));color:#fff;opacity:0;animation:fade 1s var(--ease) 1s forwards}
+@keyframes fade{to{opacity:1}}
+.hinfo small{font-size:12px;font-weight:700;color:rgba(255,255,255,.72)}
+.hinfo small b{direction:ltr;unicode-bidi:isolate;font-weight:700}
+.hinfo h2{font-size:27px;font-weight:800;line-height:1.3;margin:6px 0 16px}
+.hcta{display:flex;gap:10px}
+.hcta .btn{flex:1}
+.hcta .wa{width:54px;height:54px;border-radius:50%;border:1.5px solid rgba(255,255,255,.5);display:grid;place-items:center;color:#fff;flex:none}
+.hside{display:none}
+
+/* about */
+.about{padding:110px 0 90px}
+.big{font-size:clamp(25px,3.5vw,50px);font-weight:800;line-height:1.55;margin:16px 0 10px}
+.big em{font-style:normal;color:var(--blue)}
+.sig{font-size:13px;color:var(--mut);font-weight:700}
+.bio{margin-top:22px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);margin-top:24px;border-top:1px solid var(--line)}
+.stats div{padding:18px 0 0 10px}
+.stats div+div{border-right:1px solid var(--line);padding-right:14px}
+.stats b{display:block;font-family:Rakkas;font-weight:400;font-size:clamp(42px,4.6vw,66px);color:var(--blue);line-height:1}
+.stats b.sm{font-size:clamp(32px,3.6vw,52px);line-height:1.27}
+.stats div>span{display:block;font-size:12px;color:var(--mut);margin-top:8px;line-height:1.5}
+.roles{display:flex;flex-direction:column;gap:8px;margin-top:20px}
+.roles div{background:var(--soft);border-radius:16px;padding:14px 16px;font-size:13.5px;font-weight:800;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.roles span{font-size:11.5px;color:var(--blue);flex:none}
+
+/* frcp */
+.frcp{position:relative;height:100svh;min-height:720px;max-height:960px;overflow:hidden;color:#fff;background:radial-gradient(ellipse 80% 62% at 50% 38%,#2E52EC 0%,#1A34B4 100%)}
+.fg{position:absolute;z-index:1;top:76px;left:0;right:0;text-align:center}
+.fg h2{font-family:Rakkas;font-weight:400;color:#fff;will-change:transform}
+.robe{position:absolute;z-index:2;left:0;right:0;margin-inline:auto;top:150px;height:min(720px,88svh);will-change:transform;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 14%,#000 86%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 14%,#000 86%,transparent 100%)}
+.ftx{position:absolute;z-index:3;left:0;right:0;bottom:0;padding:150px 22px 104px;background:linear-gradient(180deg,rgba(20,38,150,0),rgba(20,38,150,.9) 45%,#14268F)}
+.ftx small{font-size:12.5px;font-weight:700;opacity:.75}
+.ftx h3{font-size:26px;font-weight:800;line-height:1.35;margin:8px 0 10px}
+.ftx p{font-size:13.5px;line-height:1.85;opacity:.85}
+.ftl{display:none}
+
+/* specialties */
+.spec{padding:100px 0 80px}
+.sh{margin-bottom:22px}
+.sh .sub{margin-top:8px;max-width:420px}
+.sc{display:grid;grid-template-columns:50px 1fr;gap:10px;padding:15px 0;border-top:1px solid var(--line)}
+.sc b{font-family:Rakkas;font-weight:400;font-size:32px;color:var(--blue);line-height:1;transition:color .4s}
+.sc h4{font-size:16.5px;font-weight:800;margin-bottom:3px}
+.sc p{font-size:12.5px;color:var(--mut);line-height:1.7;transition:color .4s}
+.sc .more{display:none}
+
+/* journey */
+.jour{padding:90px 0 90px}
+.tl{position:relative;margin-top:22px;padding-right:24px}
+.tl .track,.tl .fill{position:absolute;right:5px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.tl .fill{background:var(--blue);transform-origin:top;transform:scaleY(0)}
+.ti{position:relative;padding:0 0 18px}
+.ti:before{content:"";position:absolute;right:-24px;top:9px;width:12px;height:12px;border-radius:50%;background:#fff;border:2.5px solid var(--line);transition:background .4s,border-color .4s}
+.ti.on:before{border-color:var(--blue);background:var(--blue)}
+.ti b{font-family:Rakkas;font-weight:400;font-size:30px;color:var(--blue);line-height:1;display:block}
+.ti h4{font-size:15.5px;font-weight:800;margin:5px 0 2px}
+.ti p{font-size:12.5px;color:var(--mut)}
+.ti i{font-style:normal;display:inline-block;background:var(--tint);color:var(--blue);font-size:11px;font-weight:800;padding:3px 10px;border-radius:20px;margin-top:6px}
+
+/* contact */
+.con{padding:80px 0 70px}
+.con .sub{margin:10px 0 20px}
+.pl{display:flex;gap:12px;align-items:center;padding:14px;background:var(--soft);border-radius:18px;margin-bottom:8px}
+.pl i{width:40px;height:40px;border-radius:12px;background:#fff;flex:none;display:grid;place-items:center;color:var(--blue)}
+.pl i svg{width:19px;height:19px;fill:currentColor}
+.pl b{display:block;font-size:14.5px;font-weight:800;line-height:1.45}
+.pl span{font-size:12px;color:var(--mut)}
+.pl.soon{background:#fff;border:1.5px dashed var(--line)}
+.pl.main{background:var(--blue);color:#fff;flex-wrap:wrap;transition:transform .4s var(--ease)}
+.pl.main:hover{transform:translateY(-2px)}
+.pl.main span{color:rgba(255,255,255,.75)}
+.pl.main small{display:block;font-size:11px;font-weight:800;opacity:.7;margin-bottom:2px}
+.pl.main div{flex:1;min-width:0}
+.pl.main u{text-decoration:none;font-size:12px;font-weight:800;background:rgba(255,255,255,.16);padding:7px 12px;border-radius:20px;white-space:nowrap}
+.phone{display:inline-block;font-family:Rakkas;font-size:clamp(38px,5vw,64px);color:var(--blue);line-height:1.1;letter-spacing:.02em}
+.notes{list-style:none;margin-top:22px;border-top:1px solid var(--line)}
+.notes li{display:flex;justify-content:space-between;gap:14px;padding:13px 0;border-bottom:1px solid var(--line);font-size:13px;color:var(--mut)}
+.notes li b{color:var(--ink);font-weight:800;flex:none}
+.notes li.hl b{color:var(--blue)}
+
+@media (min-width:900px){
+  .notes li{font-size:15px;padding:16px 0}
+  .pl.main u{font-size:13px}
+}
+
+.ccta{display:flex;gap:10px;margin-top:16px}
+.ccta .btn-b{flex:1}
+.dk-only{display:none}
+
+/* footer */
+.foot{position:relative;background:var(--blue);color:#fff;overflow:hidden;padding-top:26px}
+.fr{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center}
+.fr nav{display:flex;gap:20px;font-size:13px;font-weight:700;opacity:.9;flex-wrap:wrap;justify-content:center}
+.fr .cp{font-size:11.5px;opacity:.6}
+.fbig{text-align:center;margin-top:clamp(22px,4vw,54px);overflow:hidden;border-top:1px solid rgba(255,255,255,.18)}
+.fbig h2{font-family:Rakkas;font-weight:400;line-height:1.12;padding:.1em 0 .16em;color:#fff;background:linear-gradient(100deg,#fff 0 40%,#B9C8FF 50%,#fff 60% 100%);background-size:260% 100%;background-position:0 0;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.fsig{display:flex;justify-content:space-between;gap:12px;padding:0 0 calc(18px + env(safe-area-inset-bottom));font-size:11px;opacity:.55;letter-spacing:.02em}
+
+/* language toggle */
+.hdr{display:flex;align-items:center;gap:8px}
+.lng{height:36px;min-width:44px;padding:0 12px;border-radius:30px;border:1.5px solid var(--line);background:rgba(255,255,255,.7);color:var(--ink);font:800 13px/1 Almarai,sans-serif;cursor:pointer;transition:border-color .3s,color .3s}
+.lng:hover{border-color:var(--blue);color:var(--blue)}
+html[lang=en] .ov a span{margin-left:0;margin-right:12px}
+html[lang=en] .stats div+div{border-right:0;padding-right:0;border-left:1px solid var(--line);padding-left:14px}
+html[lang=en] .tl{padding-right:0;padding-left:24px}
+html[lang=en] .tl .track,html[lang=en] .tl .fill{right:auto;left:5px}
+html[lang=en] .ti:before{right:auto;left:-24px}
+html[lang=en] .ftl{direction:rtl}
+html[lang=en] .big{letter-spacing:-.01em}
+@media (min-width:900px){
+  .hdr{gap:12px}
+  .lng{height:48px;min-width:54px;font-size:14px}
+  html[lang=en] .hd nav a:after{transform-origin:left}
+  html[lang=en] .hside.r{right:auto;left:56px}
+  html[lang=en] .hside.l{left:auto;right:56px;text-align:right}
+  html[lang=en] .hside.l b{text-align:right}
+  html[lang=en] .ftx{right:auto;left:56px}
+  html[lang=en] .ftl{left:auto;right:56px;text-align:right}
+  html[lang=en] .stats div{padding:24px 16px 0 0}
+  html[lang=en] .stats div+div{padding-left:22px}
+  html[lang=en] .tl{padding-left:0}
+  html[lang=en] .tl .track,html[lang=en] .tl .fill{left:0;right:0}
+  html[lang=en] .tl .fill{transform-origin:left}
+  html[lang=en] .ti{padding:0 20px 0 0}
+  html[lang=en] .ti:before{left:0}
+}
+
+/* sticky booking bar (mobile) */
+.bb{position:fixed;z-index:40;left:0;right:0;bottom:0;padding:12px 16px calc(14px + env(safe-area-inset-bottom));background:rgba(255,255,255,.94);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-top:1px solid var(--line);display:flex;gap:10px;transform:translateY(110%);transition:transform .6s var(--ease)}
+.bb.show{transform:none}
+.bb .btn{flex:1;height:50px}
+.bb .wa{width:50px;height:50px;border-radius:50%;border:1.5px solid var(--line);display:grid;place-items:center;color:var(--blue);flex:none}
+
+/* ---------- desktop ---------- */
+@media (min-width:900px){
+  .hd{height:86px;padding:0 56px}
+  .hd .nm{font-size:18px}
+  .hd nav{display:flex;gap:36px;font-size:15px;font-weight:700}
+  .hd nav a{position:relative}
+  .hd nav a:after{content:"";position:absolute;right:0;left:0;bottom:-6px;height:2px;background:var(--blue);transform:scaleX(0);transform-origin:right;transition:transform .45s var(--ease)}
+  .hd nav a:hover:after{transform:scaleX(1)}
+  .hd .bk{display:inline-flex;height:48px;padding:0 26px}
+  .mb,.ov,.bb{display:none}
+  .lbl{font-size:15px}.lbl:before{width:36px}
+
+  .hero{height:100vh;min-height:720px;max-height:1000px}
+  .kick{display:none}
+  .mast{top:56px}
+  .doc{width:auto;height:calc(100vh - 20px);max-height:980px;top:150px;bottom:auto}
+  .shade,.hinfo{display:none}
+  .hside{display:block;position:absolute;z-index:4;bottom:64px;opacity:0;animation:fade 1s var(--ease) 1s forwards}
+  .hside.r{right:56px;width:300px}
+  .hside.l{left:56px;width:230px}
+  .hside small{display:block;font-size:13px;font-weight:700;color:var(--mut)}
+  .hside h2{font-size:32px;font-weight:800;line-height:1.3;margin:8px 0 20px}
+  .hside.l b{display:block;font-size:13px;font-weight:800;letter-spacing:.06em;direction:ltr;text-align:left;margin-bottom:8px}
+  .hside.l p{font-size:15px;line-height:1.8;color:var(--mut)}
+
+  .about{padding:150px 0 130px;display:grid;grid-template-columns:1.25fr 1fr;gap:110px;align-items:end}
+  .sig{font-size:16px}
+  .bio{margin-top:0}
+  .stats{margin-top:36px}
+  .stats div{padding:24px 0 0 16px}.stats div+div{padding-right:22px}
+  .stats div>span{font-size:14px}
+  .roles{flex-direction:row;gap:10px;margin-top:30px}
+  .roles div{flex:1;flex-direction:column;align-items:flex-start;font-size:15px;padding:18px}
+  .roles span{font-size:13px}
+
+  .frw{height:170vh;position:relative}
+  .frcp{position:sticky;top:0;height:100vh;min-height:760px;max-height:1000px}
+  .fg{top:60px}
+  .robe{top:auto;bottom:-160px;height:min(960px,108vh)}
+  .ftx{right:56px;left:auto;bottom:80px;width:360px;padding:0;background:none}
+  .ftx h3{font-size:38px;line-height:1.3}
+  .ftx p{font-size:16px}
+  .ftl{display:block;position:absolute;z-index:3;left:56px;bottom:80px;font-size:15px;font-weight:700;opacity:.8;direction:ltr;text-align:left;line-height:1.7}
+
+  .spec,.art{padding:140px 0 120px}
+  .sh{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:46px}
+  .sg{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .sc{display:flex;flex-direction:column;justify-content:space-between;gap:0;border:1px solid var(--line);border-radius:26px;padding:30px;min-height:260px;transition:background .5s var(--ease),border-color .5s,color .5s,transform .5s var(--ease)}
+  .sc b{font-size:56px}
+  .sc h4{font-size:24px;margin-bottom:8px}
+  .sc p{font-size:15px}
+  .sc .more{display:inline-flex;margin-top:14px;font-size:14px;font-weight:800;border-bottom:1.5px solid currentColor;padding-bottom:2px;opacity:0;transform:translateY(8px);transition:opacity .4s,transform .5s var(--ease)}
+  .sc:hover{background:var(--blue);border-color:var(--blue);color:#fff;transform:translateY(-4px)}
+  .sc:hover b{color:#fff}.sc:hover p{color:rgba(255,255,255,.85)}
+  .sc:hover .more{opacity:1;transform:none}
+
+  .jour{padding:120px 0 130px;background:var(--soft)}
+  .tl{display:grid;grid-template-columns:repeat(6,1fr);margin-top:70px;padding-right:0}
+  .tl .track,.tl .fill{right:0;left:0;top:84px;bottom:auto;width:auto;height:2px}
+  .tl .fill{transform-origin:right;transform:scaleX(0)}
+  .ti{padding:0 0 0 20px}
+  .ti:before{right:0;top:77px;width:16px;height:16px;border-width:3px;background:var(--soft)}
+  .ti b{font-size:52px;height:70px}
+  .ti h4{font-size:17px;margin-top:42px;line-height:1.5}
+  .ti p{font-size:14px;margin-top:4px}
+  .ti i{background:#fff;font-size:12px}
+
+  .con{padding:60px 0 130px;display:grid;grid-template-columns:1fr 1fr;gap:90px;align-items:center}
+  .con .h2{font-size:60px}
+  .con .sub{margin:18px 0 30px}
+  .pl{padding:22px;border-radius:22px;margin-bottom:12px}
+  .pl i{width:50px;height:50px;border-radius:14px}
+  .pl b{font-size:18px}.pl span{font-size:14px}
+  .ccta .btn-b{flex:none;height:60px;padding:0 34px}
+  .dk-only{display:inline}
+  .ccta .btn-o{height:60px}
+
+  .foot{padding-top:40px}
+  .fr{flex-direction:row;justify-content:space-between;padding:0 56px}
+  .fr nav{gap:30px;font-size:15px}
+  .fr .cp{font-size:14px}
+  .fbig{margin-top:30px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*:before,*:after{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important}
+  .rv,.ln>span{opacity:1;transform:none}
+}
+</style>
 </head>
-<body>
-  <div class="page-grain" aria-hidden="true"></div>
-  <header class="site-header" id="top">
-    <div class="container header-inner">
-      <a class="brand" href="#top" aria-label="د. أحمد الكناني — الصفحة الرئيسية">
-        <span class="brand-mark">AK</span>
-        <span class="brand-copy">
-          <strong data-i18n="brandName">د. أحمد الكناني</strong>
-          <small data-i18n="brandSub">FRCP · LONDON</small>
-        </span>
-      </a>
-      <button class="menu-toggle" type="button" aria-label="فتح القائمة" aria-expanded="false">
-        <span></span><span></span>
-      </button>
-      <nav class="main-nav" aria-label="القائمة الرئيسية">
-        <a href="#about" data-i18n="navAbout">عن الطبيب</a>
-        <a href="#specialties" data-i18n="navSpecialties">الاختصاصات</a>
-        <a href="#journey" data-i18n="navJourney">الرحلة</a>
-        <a href="#contact" data-i18n="navContact">تواصل</a>
-      </nav>
-      <div class="header-actions">
-        <button class="language-toggle" type="button" aria-label="Switch to English">EN</button>
-        <a class="button button-small button-dark" href="#contact"><span data-i18n="book">احجز موعدك</span><span aria-hidden="true">↗</span></a>
-      </div>
-    </div>
-  </header>
+<body style="">
 
-  <main>
-    <section class="hero section-shell" aria-labelledby="hero-title">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="heroEyebrow">د. أحمد علي الكناني · FRCP London</span></div>
-          <h1 id="hero-title"><span data-i18n="heroNameFirst">د. أحمد علي</span><br><em data-i18n="heroNameLast">الكناني</em></h1>
-          <p class="hero-specialty" data-i18n="heroSpecialty">اختصاص دقيق في الغدد الصماء والسكري</p>
-          <p class="hero-description" data-i18n="heroDescription">رعاية متخصصة تجمع بين الخبرة السريرية، والتعليم الطبي، وأحدث ما توصل إليه الدليل العلمي.</p>
-          <div class="credential-line">
-            <span>MD</span><i></i><span>CABM-Endo</span><i></i><span>FRCP (London)</span>
-          </div>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#contact"><span data-i18n="book">احجز موعدك</span><span class="button-arrow" aria-hidden="true">↗</span></a>
-            <a class="text-link" href="#about"><span data-i18n="discover">اكتشف المسيرة المهنية</span><span aria-hidden="true">↓</span></a>
-          </div>
-          <div class="hero-footnote">
-            <span class="footnote-dot"></span>
-            <span data-i18n="heroLocation">بغداد، العراق · مدير مركز النخبة للغدد والسكري</span>
-          </div>
-        </div>
+<header class="hd solid" id="hd">
+  <a href="#top" class="nm" data-en="Dr. Ahmed Alkinani">د. أحمد الكناني</a>
+  <nav><a href="#about" data-en="About">عن الطبيب</a><a href="#spec" data-en="Specialties">الاختصاصات</a><a href="#journey" data-en="Journey">الرحلة</a><a href="#contact" data-en="Contact">تواصل</a></nav>
+  <div class="hdr"><button class="lng" id="lng" type="button" lang="en" aria-label="English">EN</button>
+  <a href="#contact" class="btn btn-b bk" data-en="Book an appointment">احجز موعدك</a>
+  <button class="mb" id="mb" aria-label="القائمة"><i></i><i></i></button></div>
+</header>
 
-        <div class="hero-visual" aria-label="صورة الدكتور أحمد الكناني">
-          <div class="portrait-orbit orbit-one"></div>
-          <div class="portrait-orbit orbit-two"></div>
-          <div class="portrait-backdrop"></div>
-          <div class="portrait-frame">
-            <img src="https://mohammedaliweb.com/demo/doctor/fake-suit-cut.webp" alt="د. أحمد علي الكناني" class="doctor-portrait" onerror="this.style.display='none'">
-            <div class="portrait-fallback" aria-hidden="true">
-              <span>AK</span>
-              <small>DOCTOR PROFILE</small>
-            </div>
-          </div>
-          <div class="portrait-caption"><span>01 / 04</span><span data-i18n="portraitCaption">الطب بعلمٍ وإنسانية</span></div>
-          <div class="floating-credential">
-            <span class="credential-seal">FRCP</span>
-            <span><strong data-i18n="fellowshipShort">زميل الكلية الملكية</strong><small>London · 2024</small></span>
-          </div>
-          <span class="visual-index" aria-hidden="true">A.</span>
-        </div>
-      </div>
-      <div class="hero-bottom container">
-        <span data-i18n="scrollLabel">اكتشف المزيد</span>
-        <span class="scroll-line"></span>
-        <span class="hero-bottom-note">EST. IN CLINICAL CARE</span>
-      </div>
-    </section>
+<div class="ov" id="ov">
+  <a href="#about" data-en="&lt;span&gt;01&lt;/span&gt;About"><span>٠١</span>عن الطبيب</a>
+  <a href="#spec" data-en="&lt;span&gt;02&lt;/span&gt;Specialties"><span>٠٢</span>الاختصاصات</a>
+  <a href="#journey" data-en="&lt;span&gt;03&lt;/span&gt;Journey"><span>٠٣</span>الرحلة</a>
+  <a href="#contact" data-en="&lt;span&gt;04&lt;/span&gt;Contact"><span>٠٤</span>تواصل</a>
+  <a href="#contact" class="btn btn-b" data-en="Book an appointment">احجز موعدك</a>
+</div>
 
-    <section class="about-section section-shell" id="about">
-      <div class="container">
-        <div class="section-kicker reveal"><span>01</span><span data-i18n="aboutKicker">عن الطبيب</span></div>
-        <div class="about-grid">
-          <div class="about-intro reveal">
-            <p class="section-overline" data-i18n="aboutOverline">الخبرة تصنع الفرق</p>
-            <h2 data-i18n="aboutTitle">معرفة عميقة،<br><em>ورعاية أقرب للإنسان.</em></h2>
-            <p class="body-copy" data-i18n="aboutBody">اختصاص دقيق في الغدد الصماء والسكري، واختصاص أمراض باطنية، في بغداد. عضو اللجنة العلمية وهيئة التدريب في البورد العربي، ويجمع في عمله بين الممارسة السريرية والتعليم الطبي والبحث العلمي.</p>
-            <a class="underlined-link" href="#journey"><span data-i18n="viewJourney">تعرّف على الرحلة المهنية</span><span aria-hidden="true">↗</span></a>
-          </div>
-          <div class="about-quote reveal">
-            <span class="quote-mark">“</span>
-            <blockquote data-i18n="quote">الطبيب الجيد لا يُقاس بما يعرفه فقط، بل بكيف يفكّر، وكيف يستمر في التعلّم.</blockquote>
-            <span class="quote-author" data-i18n="quoteAuthor">— د. أحمد الكناني</span>
-            <div class="quote-decoration" aria-hidden="true">A</div>
-          </div>
-        </div>
+<main>
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="kick" data-en="Dr. Ahmed Ali">د. أحمد علي</div>
+  <div class="mast" data-par="-0.18" style="translate: none; rotate: none; scale: none; transform: translate(0%, 35%);"><h1><span class="fit ok" data-fit=".94,.78" data-en="Alkinani" style="font-size: 213.967px;">الكناني</span></h1></div>
+  <img class="doc" src="https://mohammedaliweb.com/demo/doctor/img/fake-suit-cut.webp" alt="د. أحمد الكناني" fetchpriority="high">
+  <div class="shade"></div>
+  <div class="hinfo">
+    <small data-en="Dr. Ahmed A. Alkinani · &lt;b&gt;FRCP London&lt;/b&gt;">د. أحمد علي الكناني · <b>FRCP London</b></small>
+    <h2 data-en="Endocrinology &amp; Diabetes&lt;br&gt;Subspecialist">اختصاص دقيق<br>غدد صماء وسكري</h2>
+    <div class="hcta"><a href="#contact" class="btn btn-b" data-en="Book an appointment">احجز موعدك</a><a href="#demo" target="_blank" rel="noopener" class="wa" aria-label="واتساب"><svg class="ico"><use href="#i-wa"></use></svg></a></div>
+  </div>
+  <div class="hside r"><small data-en="Dr. Ahmed A. Alkinani">د. أحمد علي الكناني</small><h2 data-en="Endocrinology &amp; Diabetes&lt;br&gt;Subspecialist">اختصاص دقيق<br>غدد صماء وسكري</h2><a href="#contact" class="btn btn-b" data-en="Book an appointment">احجز موعدك</a></div>
+  <div class="hside l"><b>MD · CABM-Endo · FRCP (London)</b><p data-en="Director of Al-Nukhba Endocrine &amp; Diabetes Center, and Head of Endocrinology at Al-Rafidain Hospital — Baghdad.">مدير مركز النخبة للغدد والسكري، ورئيس وحدة الغدد في مستشفى الرافدين — بغداد.</p></div>
+</section>
 
-        <div class="stats-row reveal">
-          <div class="stat-item"><strong>15<span>+</span></strong><small data-i18n="statYears">سنة من الممارسة السريرية</small></div>
-          <div class="stat-item"><strong>×3</strong><small data-i18n="statFirst">الأول على دفعته</small></div>
-          <div class="stat-item"><strong>2024</strong><small data-i18n="statFrcp">زمالة الكلية الملكية للأطباء · لندن</small></div>
-          <div class="stat-note"><span class="note-rule"></span><span data-i18n="statNote">مسيرة مهنية مبنية على التعلّم المستمر</span></div>
-        </div>
+<!-- ABOUT -->
+<section class="w about" id="about">
+  <div class="rv in">
+    <div class="lbl" data-en="About">عن الطبيب</div>
+    <p class="big" data-en="“A good doctor is measured not only by what he knows, but by &lt;em&gt;how he thinks&lt;/em&gt; — and how he &lt;em&gt;keeps learning&lt;/em&gt;.”">«الطبيب الجيد لا يُقاس بما يعرفه فقط، بل <em>بكيف يفكّر</em>، وكيف <em>يستمر في التعلّم</em>.»</p>
+    <div class="sig" data-en="— Dr. Ahmed Alkinani">— د. أحمد الكناني</div>
+  </div>
+  <div>
+    <p class="sub bio rv in" data-en="Subspecialist in endocrinology and diabetes, and specialist in internal medicine, in Baghdad; a member of the Scientific Committee and training faculty of the Arab Board. He brings together clinical practice, medical education and research.">اختصاص دقيق غدد صماء وسكري، واختصاص أمراض باطنية، في بغداد، وعضو اللجنة العلمية وهيئة التدريب في البورد العربي. يجمع بين الممارسة السريرية والتعليم الطبي والبحث العلمي.</p>
+    <div class="stats rv in" style="--d:.1s"><div><b><span data-count="15" class="done">١٥</span>+</b><span data-en="years of clinical practice">سنة من الممارسة السريرية</span></div><div><b>×<span data-count="3" class="done">٣</span></b><span data-en="times top of his class">الأول على دفعته</span></div><div><b class="sm">FRCP</b><span data-en="London Fellowship 2024">زمالة لندن ٢٠٢٤</span></div></div>
+    <div class="roles rv in" style="--d:.2s"><div data-en="Director, Al-Nukhba Endocrine &amp; Diabetes Center&lt;span&gt;NEDC&lt;/span&gt;">مدير مركز النخبة للغدد والسكري<span>NEDC</span></div><div data-en="Head of Endocrinology&lt;span&gt;Al-Rafidain Specialized Hospital&lt;/span&gt;">رئيس وحدة الغدد الصماء<span>مستشفى الرافدين التخصصي</span></div></div>
+  </div>
+</section>
 
-        <div class="institutions reveal">
-          <div class="institution"><span class="institution-monogram">N</span><span><strong data-i18n="institutionOne">مركز النخبة للغدد والسكري</strong><small>NEDC · Baghdad</small></span></div>
-          <div class="institution"><span class="institution-monogram">R</span><span><strong data-i18n="institutionTwo">مستشفى الرافدين التخصصي</strong><small data-i18n="institutionTwoSub">رئيس وحدة الغدد الصماء</small></span></div>
-          <div class="institution"><span class="institution-monogram">FR</span><span><strong data-i18n="institutionThree">الكلية الملكية للأطباء</strong><small>London · 2024</small></span></div>
-        </div>
-      </div>
-    </section>
+<!-- FRCP -->
+<div class="frw" id="frw"><section class="frcp" id="frcp">
+  <div class="fg"><h2 class="fit ok" data-fit=".94,.86" id="fgt" style="font-size: 158.073px; translate: none; rotate: none; scale: none; opacity: 1; transform: translate(0px, 0px);">FRCP</h2></div>
+  <img class="robe" id="robe" src="https://mohammedaliweb.com/demo/doctor/img/fake-robe-cut.webp" alt="د. أحمد الكناني بروب زمالة الكلية الملكية للأطباء" loading="lazy" style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px);">
+  <div class="ftx rv in"><small data-en="London · 2024">لندن · ٢٠٢٤</small><h3 data-en="Fellow of the Royal College&lt;br&gt;of Physicians of London">زميل الكلية الملكية<br>للأطباء في لندن</h3><p data-en="One of the oldest medical institutions in the world, founded in London in 1518.">واحدة من أعرق المؤسسات الطبية في العالم، تأسست في لندن عام ١٥١٨.</p></div>
+  <div class="ftl rv in" data-en="زميل الكلية الملكية&lt;br&gt;للأطباء في لندن&lt;br&gt;٢٠٢٤">Fellow of the<br>Royal College of Physicians<br>London · 2024</div>
+</section></div>
 
-    <section class="fellowship-section section-shell">
-      <div class="container fellowship-card reveal">
-        <div class="fellowship-image">
-          <img src="https://mohammedaliweb.com/demo/doctor/fake-robe-cut.webp" alt="د. أحمد الكناني في حفل الزمالة الملكية" onerror="this.style.display='none'">
-          <div class="fellowship-image-fallback" aria-hidden="true"><span>FRCP</span><small>ROYAL COLLEGE OF PHYSICIANS</small></div>
-          <span class="image-location">LONDON · 2024</span>
-        </div>
-        <div class="fellowship-copy">
-          <p class="section-overline" data-i18n="fellowshipOverline">محطة مهنية مميزة · 2024</p>
-          <h2 data-i18n="fellowshipTitle">زميل الكلية الملكية<br><em>للأطباء في لندن</em></h2>
-          <p data-i18n="fellowshipBody">زمالة الكلية الملكية للأطباء (FRCP)، إحدى أعرق المؤسسات الطبية في العالم، ومقرها لندن — المملكة المتحدة.</p>
-          <div class="fellowship-signature"><span class="signature-line"></span><span>Fellow of the Royal College of Physicians</span></div>
-        </div>
-        <div class="fellowship-stamp" aria-hidden="true">FRCP<br><small>2024</small></div>
-      </div>
-    </section>
+<!-- SPECIALTIES -->
+<section class="w spec" id="spec">
+  <div class="sh"><div class="rv in"><div class="lbl" data-en="Specialties">الاختصاصات</div><h2 class="h2" data-en="How can I help you?">بماذا يمكنني مساعدتك؟</h2></div><p class="sub rv in" style="--d:.1s" data-en="Specialist, evidence-based care for everything related to hormones, blood sugar and metabolism.">رعاية متخصصة مبنية على الدليل العلمي، لكل ما يخص الهرمونات والسكر والأيض.</p></div>
+  <div class="sg">
+    <div class="sc rv in"><b data-en="01">٠١</b><div><h4 data-en="Diabetes">داء السكري</h4><p data-en="Type 1, type 2 and gestational diabetes, with the latest monitoring and treatment.">النوع الأول والثاني وسكري الحمل، بأحدث طرق المتابعة والعلاج.</p><span class="more" data-en="Learn more →">اعرف أكثر ←</span></div></div>
+    <div class="sc rv in" style="--d:.06s"><b data-en="02">٠٢</b><div><h4 data-en="Thyroid">الغدة الدرقية</h4><p data-en="Under- and overactive thyroid, nodules and autoimmune thyroid disease.">القصور وفرط النشاط، العقيدات، وأمراض المناعة الذاتية.</p><span class="more" data-en="Learn more →">اعرف أكثر ←</span></div></div>
+    <div class="sc rv in" style="--d:.12s"><b data-en="03">٠٣</b><div><h4 data-en="Pituitary">الغدة النخامية</h4><p data-en="Pituitary hormone disorders and benign pituitary tumours.">اضطرابات الهرمونات النخامية وأورامها الحميدة.</p><span class="more" data-en="Learn more →">اعرف أكثر ←</span></div></div>
+    <div class="sc rv in"><b data-en="04">٠٤</b><div><h4 data-en="Adrenal">الغدة الكظرية</h4><p data-en="Cortisol disorders and hormone-driven high blood pressure.">اضطرابات الكورتيزول وضغط الدم ذي المنشأ الهرموني.</p><span class="more" data-en="Learn more →">اعرف أكثر ←</span></div></div>
+    <div class="sc rv in" style="--d:.06s"><b data-en="05">٠٥</b><div><h4 data-en="Obesity &amp; Metabolism">السمنة والأيض</h4><p data-en="Treating obesity as a metabolic disease, with modern evidence-based therapies.">علاج السمنة كمرض أيضي بعلاجات حديثة مبنية على الدليل.</p><span class="more" data-en="Learn more →">اعرف أكثر ←</span></div></div>
+    <div class="sc rv in" style="--d:.12s"><b data-en="06">٠٦</b><div><h4 data-en="Fatty Liver">الكبد الدهني</h4><p data-en="Diagnosis and treatment of metabolic fatty liver disease.">تشخيص ومعالجة الكبد الدهني المرتبط بالأيض.</p><span class="more" data-en="Learn more →">اعرف أكثر ←</span></div></div>
+  </div>
+</section>
 
-    <section class="specialties-section section-shell" id="specialties">
-      <div class="container">
-        <div class="section-kicker reveal"><span>02</span><span data-i18n="specialtiesKicker">الاختصاصات</span></div>
-        <div class="section-heading-row reveal">
-          <div><p class="section-overline" data-i18n="specialtiesOverline">رعاية متخصصة مبنية على الدليل العلمي</p><h2 data-i18n="specialtiesTitle">بماذا يمكنني<br><em>مساعدتك؟</em></h2></div>
-          <p class="section-side-copy" data-i18n="specialtiesIntro">رعاية متخصصة لكل ما يخص الهرمونات والسكر والأيض، مع اهتمام بالتفاصيل التي تصنع فرقاً في رحلة العلاج.</p>
-        </div>
-        <div class="specialty-grid">
-          <article class="specialty-card reveal"><span class="card-number">01</span><div class="specialty-icon icon-diabetes" aria-hidden="true"><span></span><span></span><span></span></div><h3 data-i18n="spec1Title">داء السكري</h3><p data-i18n="spec1Body">النوع الأول والثاني وسكري الحمل، بأحدث طرق المتابعة والعلاج.</p><a href="#contact" class="card-link"><span data-i18n="learnMore">اعرف أكثر</span><span aria-hidden="true">↗</span></a></article>
-          <article class="specialty-card reveal"><span class="card-number">02</span><div class="specialty-icon icon-thyroid" aria-hidden="true"><span></span><span></span></div><h3 data-i18n="spec2Title">الغدة الدرقية</h3><p data-i18n="spec2Body">القصور وفرط النشاط، العقيدات، وأمراض المناعة الذاتية.</p><a href="#contact" class="card-link"><span data-i18n="learnMore">اعرف أكثر</span><span aria-hidden="true">↗</span></a></article>
-          <article class="specialty-card reveal"><span class="card-number">03</span><div class="specialty-icon icon-pituitary" aria-hidden="true"><span></span><span></span></div><h3 data-i18n="spec3Title">الغدة النخامية</h3><p data-i18n="spec3Body">اضطرابات الهرمونات النخامية وأورامها الحميدة.</p><a href="#contact" class="card-link"><span data-i18n="learnMore">اعرف أكثر</span><span aria-hidden="true">↗</span></a></article>
-          <article class="specialty-card reveal"><span class="card-number">04</span><div class="specialty-icon icon-adrenal" aria-hidden="true"><span></span><span></span></div><h3 data-i18n="spec4Title">الغدة الكظرية</h3><p data-i18n="spec4Body">اضطرابات الكورتيزول وضغط الدم ذي المنشأ الهرموني.</p><a href="#contact" class="card-link"><span data-i18n="learnMore">اعرف أكثر</span><span aria-hidden="true">↗</span></a></article>
-          <article class="specialty-card reveal"><span class="card-number">05</span><div class="specialty-icon icon-metabolism" aria-hidden="true"><span></span><span></span><span></span></div><h3 data-i18n="spec5Title">السمنة والأيض</h3><p data-i18n="spec5Body">علاج السمنة كمرض أيضي بعلاجات حديثة مبنية على الدليل.</p><a href="#contact" class="card-link"><span data-i18n="learnMore">اعرف أكثر</span><span aria-hidden="true">↗</span></a></article>
-          <article class="specialty-card reveal"><span class="card-number">06</span><div class="specialty-icon icon-liver" aria-hidden="true"><span></span></div><h3 data-i18n="spec6Title">الكبد الدهني</h3><p data-i18n="spec6Body">تشخيص ومعالجة الكبد الدهني المرتبط بالأيض.</p><a href="#contact" class="card-link"><span data-i18n="learnMore">اعرف أكثر</span><span aria-hidden="true">↗</span></a></article>
-        </div>
-      </div>
-    </section>
+<!-- JOURNEY -->
+<section class="jour" id="journey"><div class="w">
+  <div class="rv in"><div class="lbl" data-en="Journey">الرحلة</div><h2 class="h2" data-en="From Baghdad to London">من بغداد إلى لندن</h2></div>
+  <div class="tl" id="tl">
+    <div class="track"></div><div class="fill" id="tlf" style="translate: none; rotate: none; scale: none; transform: scale(1, 0);"></div>
+    <div class="ti" style="translate: none; rotate: none; scale: none; transform: translate(0px, 24px); opacity: 0;"><b data-en="2008">٢٠٠٨</b><h4 data-en="MBChB — Medicine &amp; Surgery">بكالوريوس الطب والجراحة</h4><p data-en="Al-Kindy College of Medicine — University of Baghdad">كلية طب الكندي — جامعة بغداد</p></div>
+    <div class="ti" style="translate: none; rotate: none; scale: none; transform: translate(0px, 24px); opacity: 0;"><b data-en="2016">٢٠١٦</b><h4 data-en="Diploma in Internal Medicine">دبلوم الأمراض الباطنية</h4><p data-en="University of Kufa">جامعة الكوفة</p><i data-en="Top of his class">الأول على الدفعة</i></div>
+    <div class="ti" style="translate: none; rotate: none; scale: none; transform: translate(0px, 24px); opacity: 0;"><b data-en="2017">٢٠١٧</b><h4 data-en="Iraqi &amp; Arab Boards">البورد العراقي والعربي</h4><p data-en="Internal Medicine · FICMS · CABM">الأمراض الباطنية · FICMS · CABM</p></div>
+    <div class="ti" style="translate: none; rotate: none; scale: none; transform: translate(0px, 24px); opacity: 0;"><b data-en="2022">٢٠٢٢</b><h4 data-en="MSc Endocrinology &amp; Diabetes">ماجستير الغدد الصماء والسكري</h4><p data-en="University of Basrah">جامعة البصرة</p><i data-en="Top of his class">الأول على الدفعة</i></div>
+    <div class="ti" style="translate: none; rotate: none; scale: none; transform: translate(0px, 24px); opacity: 0;"><b data-en="2023">٢٠٢٣</b><h4 data-en="Arab Board — Endocrinology">البورد العربي — الغدد الصماء</h4><p data-en="Arab Board of Health Specializations">المجلس العربي للاختصاصات الصحية</p><i data-en="Ranked first of all candidates">الأول على جميع المتقدمين</i></div>
+    <div class="ti" style="translate: none; rotate: none; scale: none; transform: translate(0px, 24px); opacity: 0;"><b data-en="2024">٢٠٢٤</b><h4 data-en="Fellowship of the Royal College of Physicians">زمالة الكلية الملكية للأطباء</h4><p data-en="London — United Kingdom">لندن — المملكة المتحدة</p></div>
+  </div>
+</div></section>
 
-    <section class="journey-section section-shell" id="journey">
-      <div class="container">
-        <div class="section-kicker reveal"><span>03</span><span data-i18n="journeyKicker">الرحلة المهنية</span></div>
-        <div class="journey-heading reveal">
-          <p class="section-overline" data-i18n="journeyOverline">التعلّم رحلة مستمرة</p>
-          <h2 data-i18n="journeyTitle">من بغداد <em>إلى لندن.</em></h2>
-          <p data-i18n="journeyIntro">محطات أكاديمية ومهنية شكّلت مسيرة متواصلة في الطب الباطني والغدد الصماء والسكري.</p>
-        </div>
-        <div class="timeline">
-          <article class="timeline-item reveal"><span class="timeline-year">2008</span><div class="timeline-dot"></div><div class="timeline-content"><h3 data-i18n="journey1Title">بكالوريوس الطب والجراحة</h3><p data-i18n="journey1Body">كلية طب الكندي — جامعة بغداد</p></div><span class="timeline-tag">MD</span></article>
-          <article class="timeline-item reveal"><span class="timeline-year">2016</span><div class="timeline-dot"></div><div class="timeline-content"><h3 data-i18n="journey2Title">دبلوم الأمراض الباطنية</h3><p data-i18n="journey2Body">جامعة الكوفة</p></div><span class="timeline-tag" data-i18n="firstPlace">الأول على الدفعة</span></article>
-          <article class="timeline-item reveal"><span class="timeline-year">2017</span><div class="timeline-dot"></div><div class="timeline-content"><h3 data-i18n="journey3Title">البورد العراقي والعربي</h3><p data-i18n="journey3Body">الأمراض الباطنية · FICMS · CABM</p></div><span class="timeline-tag">FICMS · CABM</span></article>
-          <article class="timeline-item reveal"><span class="timeline-year">2022</span><div class="timeline-dot"></div><div class="timeline-content"><h3 data-i18n="journey4Title">ماجستير الغدد الصماء والسكري</h3><p data-i18n="journey4Body">جامعة البصرة</p></div><span class="timeline-tag" data-i18n="firstPlace">الأول على الدفعة</span></article>
-          <article class="timeline-item reveal"><span class="timeline-year">2023</span><div class="timeline-dot"></div><div class="timeline-content"><h3 data-i18n="journey5Title">البورد العربي — الغدد الصماء</h3><p data-i18n="journey5Body">المجلس العربي للاختصاصات الصحية</p></div><span class="timeline-tag" data-i18n="topCandidates">الأول على جميع المتقدمين</span></article>
-          <article class="timeline-item timeline-highlight reveal"><span class="timeline-year">2024</span><div class="timeline-dot"></div><div class="timeline-content"><h3 data-i18n="journey6Title">زمالة الكلية الملكية للأطباء</h3><p data-i18n="journey6Body">لندن — المملكة المتحدة</p></div><span class="timeline-tag">FRCP · London</span></article>
-        </div>
-      </div>
-    </section>
+<!-- CONTACT -->
+<section class="w con" id="contact">
+  <div class="rv"><div class="lbl" data-en="Contact">تواصل</div><h2 class="h2" data-en="Book your visit&lt;br&gt;with Dr. Ahmed">احجز موعدك<br>مع د. أحمد</h2><p class="sub" data-en="Book by phone or WhatsApp — patients with a prior booking are always seen first.">احجز موعدك عبر الهاتف أو واتساب، والأولوية دائماً لمن حجز مسبقاً.</p>
+    <a href="#demo" class="phone" dir="ltr">0770 000 0000</a>
+    <div class="ccta"><a href="#demo" target="_blank" rel="noopener" class="btn btn-b" data-en="&lt;svg class=&quot;ico&quot;&gt;&lt;use href=&quot;#i-wa&quot;/&gt;&lt;/svg&gt;WhatsApp"><svg class="ico"><use href="#i-wa"></use></svg>واتساب<span class="dk-only">&nbsp;مباشر</span></a><a href="#demo" class="btn btn-o" data-en="Call">اتصال</a></div>
+    <ul class="notes">
+      <li data-en="&lt;b&gt;Clinic days&lt;/b&gt;Closed on Mondays and Fridays"><b>أيام الدوام</b>العيادة مغلقة يومي الاثنين والجمعة</li>
+      <li data-en="&lt;b&gt;Emergencies&lt;/b&gt;Please go straight to hospital — the clinic does not receive them"><b>الحالات الطارئة</b>تُراجَع المستشفى مباشرة، فالعيادة لا تستقبلها</li>
+    </ul></div>
+  <div class="rv" style="--d:.1s">
+    <a class="pl main" href="#demo" target="_blank" rel="noopener"><i><svg><use href="#i-pin"></use></svg></i><div><small data-en="Private clinic">العيادة الخاصة</small><b data-en="Al-Shifa Medical Complex">مجمع الشفاء الطبي</b><span data-en="Al-Mansour · Baghdad">بغداد · المنصور</span></div><u data-en="Map →">الخريطة ←</u></a>
+    <div class="pl"><i><svg><use href="#i-pin"></use></svg></i><div><b data-en="Al-Nukhba Endocrine &amp; Diabetes Center">مركز النخبة للغدد الصماء والسكري</b><span data-en="NEDC · Baghdad">NEDC · بغداد</span></div></div>
+    <div class="pl"><i><svg><use href="#i-pin"></use></svg></i><div><b data-en="Al-Rafidain Specialized Hospital">مستشفى الرافدين التخصصي</b><span data-en="Endocrinology Unit · Baghdad">وحدة الغدد الصماء · بغداد</span></div></div>
+  </div>
+</section>
+</main>
 
-    <section class="contact-section section-shell" id="contact">
-      <div class="container">
-        <div class="section-kicker reveal"><span>04</span><span data-i18n="contactKicker">تواصل</span></div>
-        <div class="contact-panel reveal">
-          <div class="contact-main">
-            <p class="section-overline" data-i18n="contactOverline">خطوتك الأولى نحو رعاية متخصصة</p>
-            <h2 data-i18n="contactTitle">احجز موعدك<br><em>مع د. أحمد.</em></h2>
-            <p data-i18n="contactIntro">للحجز والاستفسار، يرجى التواصل عبر الهاتف أو واتساب. الأفضلية دائماً لمن حجز موعداً مسبقاً.</p>
-            <div class="contact-actions">
-              <a class="button button-light" href="tel:07700000000"><span data-i18n="callClinic">اتصل بالعيادة</span><span aria-hidden="true">↗</span></a>
-              <a class="contact-number" href="tel:07700000000" dir="ltr">0770 000 0000</a>
-            </div>
-            <small class="contact-disclaimer" data-i18n="contactDisclaimer">يرجى تأكيد رقم الهاتف ومواعيد العيادة قبل نشر الموقع.</small>
-          </div>
-          <div class="contact-details">
-            <div class="detail-block"><span class="detail-label" data-i18n="clinicLabel">العيادة الخاصة</span><strong data-i18n="clinicName">مجمع الشفاء الطبي</strong><p data-i18n="clinicLocation">بغداد · المنصور</p><span class="detail-arrow">↗</span></div>
-            <div class="detail-block"><span class="detail-label" data-i18n="workingDaysLabel">أيام الدوام</span><strong data-i18n="workingDays">العيادة مغلقة يومي الاثنين والجمعة</strong><p data-i18n="workingDaysNote">يرجى الاتصال لتأكيد أوقات الاستقبال</p></div>
-            <div class="detail-block emergency-block"><span class="detail-label" data-i18n="emergencyLabel">الحالات الطارئة</span><strong data-i18n="emergencyText">تُراجَع المستشفى مباشرة</strong><p data-i18n="emergencyNote">فالعيادة لا تستقبل الحالات الطارئة</p></div>
-            <div class="contact-institutions"><span>NEDC · بغداد</span><span data-i18n="contactHospital">مستشفى الرافدين التخصصي · بغداد</span></div>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
+<footer class="foot">
+  <div class="fr"><nav><a href="#top" data-en="Home">الرئيسية</a><a href="#spec" data-en="Specialties">الاختصاصات</a><a href="#demo" target="_blank" rel="noopener">LinkedIn</a></nav><span class="cp" data-en="© 2026 Dr. Ahmed Alkinani — Baghdad">© ٢٠٢٦ د. أحمد الكناني — بغداد</span></div>
+  <div class="fbig"><h2 class="fit ok" data-fit=".9,.9" id="fbig" data-en="Alkinani" style="font-size: 204.862px; translate: none; rotate: none; scale: none; background-position: 100% 0px; transform: translate(0%, 100%);">الكناني</h2></div>
+  <div class="fsig w"><span data-en="Endocrinology &amp; Diabetes Subspecialist">اختصاص دقيق غدد صماء وسكري</span><span dir="ltr">FRCP · London</span></div>
+</footer>
 
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <a class="brand footer-brand" href="#top"><span class="brand-mark">AK</span><span class="brand-copy"><strong data-i18n="brandName">د. أحمد الكناني</strong><small>FRCP · LONDON</small></span></a>
-      <p data-i18n="footerSpecialty">اختصاص دقيق في الغدد الصماء والسكري</p>
-      <div class="footer-bottom"><span>© <span id="year">2026</span> <span data-i18n="footerCopyright">د. أحمد الكناني — بغداد</span></span><a href="#top" data-i18n="backToTop">العودة للأعلى ↑</a></div>
-    </div>
-  </footer>
-</body>
-</html>
+
+<div class="bb show" id="bb"><a href="#contact" class="btn btn-b" data-en="Book an appointment">احجز موعدك</a><a href="#demo" target="_blank" rel="noopener" class="wa" aria-label="واتساب"><svg class="ico"><use href="#i-wa"></use></svg></a></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.3-1.3A10 10 0 1 0 12 2zm5 13.6c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.2c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2z"></path></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"></path></symbol>
+</defs></svg>
+
+<script defer="" src="https://mohammedaliweb.com/demo/doctor/assets/gsap.min.js"></script>
+<script defer="" src="https://mohammedaliweb.com/demo/doctor/assets/ScrollTrigger.min.js"></script>
+<script defer="" src="https://mohammedaliweb.com/demo/doctor/assets/lenis.min.js"></script>
+<script>
+addEventListener("DOMContentLoaded",function(){
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var desk = function(){ return innerWidth >= 900; };
+  var AR = '٠١٢٣٤٥٦٧٨٩', ar = function(n){ return document.documentElement.lang === 'en' ? String(n) : String(n).replace(/\d/g, function(d){ return AR[d]; }); };
+
+  /* fit giant words to their container */
+  /* language: Arabic <-> English */
+  var tr = document.querySelectorAll('[data-en]'), lngBtn = document.getElementById('lng');
+  tr.forEach(function(el){ el._ar = el.innerHTML; });
+  var TITLE = { ar: document.title, en: 'Dr. Ahmed Alkinani — Endocrinology & Diabetes Subspecialist' };
+  function setLang(l, save){
+    var en = l === 'en', root = document.documentElement;
+    root.lang = l; root.dir = en ? 'ltr' : 'rtl';
+    tr.forEach(function(el){ el.innerHTML = en ? el.dataset.en : el._ar; });
+    document.title = TITLE[l];
+    lngBtn.textContent = en ? 'عربي' : 'EN';
+    lngBtn.setAttribute('lang', en ? 'ar' : 'en');
+    lngBtn.setAttribute('aria-label', en ? 'العربية' : 'English');
+    document.querySelectorAll('[data-count].done').forEach(function(c){ c.textContent = ar(c.dataset.count); });
+    if (save){ try { localStorage.setItem('lang', l); } catch(e){} }
+    if (document.fonts) document.fonts.ready.then(fit); else fit();
+  }
+  lngBtn.addEventListener('click', function(){ setLang(document.documentElement.lang === 'en' ? 'ar' : 'en', true); });
+  var startLang = /[?&]lang=en/.test(location.search) ? 'en' : null;
+  if (!startLang){ try { startLang = localStorage.getItem('lang'); } catch(e){} }
+  if (startLang === 'en') setLang('en', false);
+
+  function fit(){
+    document.querySelectorAll('[data-fit]').forEach(function(el){
+      var f = +el.dataset.fit.split(',')[desk() ? 1 : 0];
+      var target = (el.parentElement.closest('section,footer') || document.body).clientWidth * f;
+      el.style.fontSize = '100px';
+      el.style.fontSize = (100 * target / el.offsetWidth) + 'px'; // offsetWidth ignores the scroll-scale transform
+      el.classList.add('ok');
+    });
+    if (window.ScrollTrigger) ScrollTrigger.refresh();
+  }
+  fit(); (document.fonts ? document.fonts.ready : Promise.resolve()).then(fit); setTimeout(function(){ document.querySelectorAll('.fit').forEach(function(e){ e.classList.add('ok'); }); }, 1500);
+  var rt; addEventListener('resize', function(){ clearTimeout(rt); rt = setTimeout(fit, 150); });
+
+  /* smooth scroll */
+  var lenis = null;
+  if (!reduce && window.Lenis){
+    lenis = new Lenis({ duration: .9, easing: function(t){ return Math.min(1, 1.001 - Math.pow(2, -10 * t)); }, smoothWheel: true });
+    if (window.gsap){
+      lenis.on('scroll', ScrollTrigger.update);
+      gsap.ticker.add(function(t){ lenis.raf(t * 1000); });
+      gsap.ticker.lagSmoothing(0);
+    } else {
+      (function raf(t){ lenis.raf(t); requestAnimationFrame(raf); })(0);
+    }
+  }
+
+  /* anchors + menu */
+  var html = document.documentElement;
+  document.getElementById('mb').addEventListener('click', function(){ html.classList.toggle('menu-open'); });
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click', function(e){
+      var id = a.getAttribute('href'); if (id.length < 2) return;
+      var t = document.querySelector(id); if (!t) return;
+      e.preventDefault(); html.classList.remove('menu-open');
+      if (lenis) lenis.scrollTo(t, { offset: id === '#top' ? 0 : -70 }); else t.scrollIntoView({ behavior: 'smooth' });
+    });
+  });
+
+  /* header + booking bar */
+  var hd = document.getElementById('hd'), bb = document.getElementById('bb'), last = 0;
+  function onScroll(){
+    var y = window.scrollY, heroH = document.querySelector('.hero').offsetHeight;
+    hd.classList.toggle('solid', y > 40);
+    hd.classList.toggle('hide', y > heroH * 0.6 && y > last && !html.classList.contains('menu-open'));
+    var nearEnd = y + innerHeight > document.documentElement.scrollHeight - document.querySelector('.foot').offsetHeight - 120;
+    bb.classList.toggle('show', y > heroH * 0.75 && !nearEnd);
+    last = y;
+  }
+  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+  /* reveal on view */
+  var io = new IntersectionObserver(function(es){
+    es.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { rootMargin: '0px 0px -10% 0px' });
+  document.querySelectorAll('.rv').forEach(function(el){ io.observe(el); });
+
+  /* counters */
+  var co = new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if (!e.isIntersecting) return; co.unobserve(e.target);
+      var el = e.target, to = +el.dataset.count, t0 = null;
+      el.classList.add('done');
+      if (reduce){ el.textContent = ar(to); return; }
+      (function step(t){ if (!t0) t0 = t; var p = Math.min(1, (t - t0) / 1400); el.textContent = ar(Math.round(to * (1 - Math.pow(1 - p, 3)))); if (p < 1) requestAnimationFrame(step); })(performance.now());
+    });
+  }, { threshold: .6 });
+  document.querySelectorAll('[data-count]').forEach(function(el){ el.textContent = ar(0); co.observe(el); });
+
+  /* scroll-driven moments */
+  if (window.gsap && window.ScrollTrigger && !reduce){
+    gsap.registerPlugin(ScrollTrigger);
+    var mm = gsap.matchMedia();
+
+    // hero: name drifts slower than the photo
+    gsap.to('.mast', { yPercent: 35, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
+
+    // FRCP: the one strong moment
+    mm.add('(min-width: 900px)', function(){
+      var tl = gsap.timeline({ scrollTrigger: { trigger: '#frw', start: 'top top', end: 'bottom bottom', scrub: true } });
+      tl.fromTo('#fgt', { scale: .72, opacity: .25 }, { scale: 1, opacity: 1, ease: 'none' }, 0)
+        .fromTo('#robe', { yPercent: 18 }, { yPercent: 0, ease: 'none' }, 0);
+    });
+    mm.add('(max-width: 899px)', function(){
+      gsap.fromTo('#fgt', { scale: .8, opacity: .3 }, { scale: 1, opacity: 1, ease: 'none', scrollTrigger: { trigger: '#frcp', start: 'top 85%', end: 'top 15%', scrub: true } });
+      gsap.fromTo('#robe', { yPercent: 14 }, { yPercent: 0, ease: 'none', scrollTrigger: { trigger: '#frcp', start: 'top bottom', end: 'top top', scrub: true } });
+    });
+
+    // journey line draws itself, dots light up as it passes
+    var items = gsap.utils.toArray('.ti');
+    mm.add('(min-width: 900px)', function(){
+      gsap.to('#tlf', { scaleX: 1, ease: 'none', scrollTrigger: { trigger: '#tl', start: 'top 75%', end: 'bottom 45%', scrub: .5,
+        onUpdate: function(s){ items.forEach(function(it, i){ it.classList.toggle('on', s.progress >= i / (items.length - 1) - .02); }); } } });
+    });
+    mm.add('(max-width: 899px)', function(){
+      gsap.to('#tlf', { scaleY: 1, ease: 'none', scrollTrigger: { trigger: '#tl', start: 'top 70%', end: 'bottom 60%', scrub: .5,
+        onUpdate: function(s){ items.forEach(function(it, i){ it.classList.toggle('on', s.progress >= i / (items.length - 1) - .02); }); } } });
+    });
+    items.forEach(function(it, i){ gsap.from(it, { opacity: 0, y: 24, duration: .8, ease: 'power3.out', delay: (i % 6) * .05, scrollTrigger: { trigger: it, start: 'top 88%' } }); });
+
+    // footer name rises
+    gsap.fromTo('#fbig', { yPercent: 100, backgroundPosition: '100% 0' }, { yPercent: 0, backgroundPosition: '0% 0', ease: 'power2.out', scrollTrigger: { trigger: '.fbig', start: 'top bottom', end: 'bottom bottom', scrub: .8 } });
+  } else {
+    document.querySelectorAll('.ti').forEach(function(it){ it.classList.add('on'); });
+    var f = document.getElementById('tlf'); if (f) f.style.transform = 'none';
+  }
+});
+</script>
+<script>document.addEventListener('click',e=>{if(e.target.closest('a[href="#demo"]'))e.preventDefault()});</script>
+<!--hint-up-->
+<style>#hUp{position:fixed;inset:0;z-index:2147483000;background:rgba(0,0,0,.55);pointer-events:none;opacity:0;transition:opacity .35s;font-family:Almarai,Tahoma,sans-serif;color:#fff;direction:rtl}
+#hUp.on{opacity:1}#hUp .hx{position:absolute;left:0;right:0;top:30%;text-align:center}#hUp .hx b{display:block;font-size:22px;font-weight:800}#hUp .hx small{display:block;font-size:14px;opacity:.8;margin-top:8px}
+#hUp .hh{position:absolute;left:50%;top:68%;margin-left:-24px;font-size:48px;filter:drop-shadow(0 8px 14px rgba(0,0,0,.6));animation:hUp 1.6s cubic-bezier(.45,0,.2,1) infinite}
+#hUp .hl{position:absolute;left:50%;top:calc(68% - 150px);width:3px;height:170px;margin-left:-1px;border-radius:3px;background:linear-gradient(transparent,rgba(255,255,255,.85));transform-origin:bottom;animation:hUl 1.6s cubic-bezier(.45,0,.2,1) infinite}
+@keyframes hUp{0%,8%{transform:none;opacity:0}18%{opacity:1}60%{transform:translateY(-150px);opacity:1}75%,100%{transform:translateY(-150px);opacity:0}}
+@keyframes hUl{0%,15%{transform:scaleY(0);opacity:1}60%{transform:scaleY(1);opacity:1}80%,100%{opacity:0}}</style>
+<script>(function(){var k='hint-up-doc',e=document.getElementById('hUp');try{if(localStorage.getItem(k)){e.remove();return}localStorage.setItem(k,1)}catch(_){}
+var off=function(){e.classList.remove('on');setTimeout(function(){e.remove()},400);['touchstart','wheel','keydown','pointerdown'].forEach(function(t){removeEventListener(t,off)})};
+var go=function(){setTimeout(function(){if(!e.isConnected)return;e.classList.add('on');setTimeout(off,2000);['touchstart','wheel','keydown','pointerdown'].forEach(function(t){addEventListener(t,off,{passive:true})})},1600)};if(window.__demoStart)window.__demoStart.then(go);else go()})();</script><!--/hint-up--><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;62bd6532559649e1acd1bfb07675b6c8&quot;,&quot;r&quot;:1,&quot;spa&quot;:2}" crossorigin="anonymous"></script>
+
+
+</body></html>
