@@ -296,7 +296,7 @@ html[lang=en] .big{letter-spacing:-.01em}
   <nav><a href="#about" data-en="About">عن الطبيب</a><a href="#spec" data-en="Specialties">الاختصاصات</a><a href="#journey" data-en="Journey">الرحلة</a><a href="#contact" data-en="Contact">تواصل</a></nav>
   <div class="hdr"><button class="lng" id="lng" type="button" lang="en" aria-label="English">EN</button>
   <a href="#contact" class="btn btn-b bk" data-en="Book an appointment">احجز موعدك</a>
-  <button class="mb" id="mb" aria-label="القائمة"><i></i><i></i></button></div>
+  <button class="mb" id="mb" type="button" aria-label="القائمة" aria-controls="ov" aria-expanded="false"><i></i><i></i></button></div>
 </header>
 
 <div class="ov" id="ov">
@@ -460,16 +460,50 @@ addEventListener("DOMContentLoaded",function(){
     }
   }
 
-  /* anchors + menu */
+  /* navigation + accessible mobile menu */
   var html = document.documentElement;
-  document.getElementById('mb').addEventListener('click', function(){ html.classList.toggle('menu-open'); });
-  document.querySelectorAll('a[href^="#"]').forEach(function(a){
-    a.addEventListener('click', function(e){
-      var id = a.getAttribute('href'); if (id.length < 2) return;
-      var t = document.querySelector(id); if (!t) return;
-      e.preventDefault(); html.classList.remove('menu-open');
-      if (lenis) lenis.scrollTo(t, { offset: id === '#top' ? 0 : -70 }); else t.scrollIntoView({ behavior: 'smooth' });
-    });
+  var menuButton = document.getElementById('mb');
+  var menuPanel = document.getElementById('ov');
+
+  function closeMenu(){
+    html.classList.remove('menu-open');
+    menuButton.setAttribute('aria-expanded', 'false');
+  }
+
+  menuButton.setAttribute('aria-controls', 'ov');
+  menuButton.setAttribute('aria-expanded', 'false');
+  menuButton.addEventListener('click', function(){
+    var open = html.classList.toggle('menu-open');
+    menuButton.setAttribute('aria-expanded', String(open));
+  });
+
+  // Delegation covers desktop navigation, the mobile overlay and booking links.
+  document.addEventListener('click', function(e){
+    var a = e.target.closest('a[href^="#"]');
+    if (!a) return;
+
+    var id = a.getAttribute('href');
+    if (!id || id === '#') return;
+
+    var target = document.getElementById(decodeURIComponent(id.slice(1)));
+    if (!target) return;
+
+    e.preventDefault();
+    closeMenu();
+
+    if (lenis && typeof lenis.scrollTo === 'function'){
+      try {
+        lenis.scrollTo(target, { offset: id === '#top' ? 0 : -70 });
+        return;
+      } catch (err) {
+        // Fall through to native scrolling if Lenis is unavailable or fails.
+      }
+    }
+    target.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+  });
+
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape') closeMenu();
   });
 
   /* header + booking bar */
