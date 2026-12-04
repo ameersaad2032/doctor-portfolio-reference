@@ -7,7 +7,7 @@
 <meta name="robots" content="index, follow">
 
 <link rel="preload" href="assets/fonts/rakkas-400-arabic.woff2" as="font" type="font/woff2" crossorigin="">
-<link rel="preload" href="img/fake-suit-cut.webp" as="image" fetchpriority="high">
+<link rel="preload" href="img/dental-microscope-hero.svg" as="image" fetchpriority="high">
 <link href="assets/fonts.css" rel="stylesheet">
 <style>
 :root{--blue:#2445DC;--blue-d:#1A34B4;--ink:#0E1A4A;--mut:#5A6385;--line:#E3E7F1;--soft:#F2F4FA;--tint:#EEF2FD;--ease:cubic-bezier(.22,.8,.2,1)}
@@ -435,7 +435,7 @@ addEventListener("DOMContentLoaded",function(){
   /* language: Arabic <-> English */
   var tr = document.querySelectorAll('[data-en]'), lngBtn = document.getElementById('lng');
   tr.forEach(function(el){ el._ar = el.innerHTML; });
-  var TITLE = { ar: document.title, en: 'Dr. Ahmed Alkinani — Endocrinology & Diabetes Subspecialist' };
+  var TITLE = { ar: document.title, en: 'Dr. Essam Shaker — Microscopic Endodontist' };
   function setLang(l, save){
     var en = l === 'en', root = document.documentElement;
     root.lang = l; root.dir = en ? 'ltr' : 'rtl';
@@ -511,7 +511,7 @@ addEventListener("DOMContentLoaded",function(){
     // hero: name drifts slower than the photo
     gsap.to('.mast', { yPercent: 35, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
 
-    // FRCP: the one strong moment
+    // Endodontics feature: the main microscopic-treatment visual
     mm.add('(min-width: 900px)', function(){
       var tl = gsap.timeline({ scrollTrigger: { trigger: '#frw', start: 'top top', end: 'bottom bottom', scrub: true } });
       tl.fromTo('#fgt', { scale: .72, opacity: .25 }, { scale: 1, opacity: 1, ease: 'none' }, 0)
@@ -628,7 +628,7 @@ addEventListener("DOMContentLoaded",function(){
   });
 })();
 </script>
-<script>document.addEventListener('click',e=>{if(e.target.closest('a[href="#demo"]'))e.preventDefault()});</script>
+
 
 
 
