@@ -1,6 +1,6 @@
 {
   "source_page": "https://mohammedaliweb.com/demo/doctor/",
-  "generated_at_utc": "2026-12-04T12:16:54Z",
+  "generated_at_utc": "2026-12-04T12:26:57Z",
   "assets": {
     "assets/fonts/rakkas-400-arabic.woff2": {
       "source": "https://mohammedaliweb.com/demo/doctor/assets/fonts/rakkas-400-arabic.woff2",
@@ -19,6 +19,12 @@
       "bytes": 4691,
       "sha256": "40ad51918161617ffd1cd85f4e38f63e130ece75179a7c6d71d6921605afb742",
       "content_type": "text/css"
+    },
+    "img/essam-clinic.webp": {
+      "source": "https://mohammedaliweb.com/demo/doctor/img/essam-clinic.webp",
+      "bytes": 7100,
+      "sha256": "20b38aea9a5754a2c1cfe28600be1821a334a494bcc1fc1b154aea36076a55e1",
+      "content_type": "image/webp"
     },
     "img/dental-microscope-feature.svg": {
       "source": "https://mohammedaliweb.com/demo/doctor/img/dental-microscope-feature.svg",
