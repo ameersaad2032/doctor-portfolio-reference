@@ -39,7 +39,7 @@ https://www.instagram.com/dr_essam_shaker/
 
 This project is a front-end portfolio site. It does not include a booking database or online appointment-management backend.
 
-Contact phone numbers and the detailed clinic address currently shown on the website were retained from the existing site content and should be reconfirmed by the doctor before launch; the public Instagram material reviewed confirms Baghdad as the location but does not independently verify every contact detail.
+The two clinic phone numbers and the detailed address displayed on the website were cross-checked against the public Instagram posts DgS4zOTtjhL and DepOV31N5Pa. Final approval of all contact details should still be obtained from the doctor before public launch.
 
 ## Additional verified Instagram material added
 
