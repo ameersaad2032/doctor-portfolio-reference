@@ -22,7 +22,7 @@ Contact details and profile information should be reconfirmed with the doctor be
 ## Public Instagram content
 
 The clinic section embeds a public reel about explaining the treatment plan before beginning care. The selected clinical gallery embeds three original public posts from the doctor's account:
-- Endodontic retreatment for LL7 with broken-file retrieval (November 27, 2026).
+- Endodontic retreatment for LL7 with broken-file retrieval (late November 2026).
 - Complex retreatment with a four-month follow-up (October 16, 2026).
 - Retrieval of three separated instruments using the Modified Tube Technique (June 5, 2026).
 
@@ -38,3 +38,5 @@ The profile information was gathered from the public Instagram account:
 https://www.instagram.com/dr_essam_shaker/
 
 This project is a front-end portfolio site. It does not include a booking database or online appointment-management backend.
+
+Contact phone numbers and the detailed clinic address currently shown on the website were retained from the existing site content and should be reconfirmed by the doctor before launch; the public Instagram material reviewed confirms Baghdad as the location but does not independently verify every contact detail.
