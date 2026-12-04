@@ -298,43 +298,44 @@ html[lang=en] .big{letter-spacing:-.01em}
   .ftx{padding-top:100px}
 }
 
-/* Doctor clinic visual and clinical-focus gallery */
+/* Doctor clinic video and original clinical case embeds */
 .clinic{padding:100px 0;background:#F2F4FA}
 .clinic-layout{display:grid;grid-template-columns:1fr;gap:28px;align-items:center}
 .clinic-copy .sub{margin-top:14px;max-width:540px}
-.clinic-visual{position:relative;overflow:hidden;border-radius:26px;background:#e9edf4;box-shadow:0 24px 60px rgba(14,26,74,.12)}
-.clinic-photo{width:100%;aspect-ratio:16/9;object-fit:cover}
-.clinic-caption{position:absolute;right:16px;bottom:16px;padding:10px 15px;border-radius:14px;background:rgba(255,255,255,.9);backdrop-filter:blur(10px);font-size:12px;font-weight:800;color:var(--ink)}
+.clinic-visual{position:relative;overflow:hidden;border-radius:26px;background:#fff;box-shadow:0 24px 60px rgba(14,26,74,.12)}
+.clinic-video{height:640px}
+.clinic-video iframe{display:block;width:100%;height:100%;border:0;background:#fff}
 .clinic-action{display:inline-flex;align-items:center;gap:9px;margin-top:22px;color:var(--blue);font-size:14px;font-weight:800;border-bottom:1px solid currentColor;padding-bottom:5px}
 .case-gallery{padding:100px 0 110px}
 .case-head{display:flex;flex-direction:column;gap:12px;margin-bottom:26px}
 .case-head .sub{max-width:620px}
-.case-grid{display:grid;grid-template-columns:1fr;gap:14px}
-.case-card{overflow:hidden;border:1px solid var(--line);border-radius:24px;background:#fff;transition:transform .4s var(--ease),box-shadow .4s var(--ease)}
+.case-grid{display:grid;grid-template-columns:1fr;gap:18px}
+.case-card{min-width:0;overflow:hidden;border:1px solid var(--line);border-radius:24px;background:#fff;transition:transform .4s var(--ease),box-shadow .4s var(--ease)}
 .case-card:hover{transform:translateY(-4px);box-shadow:0 18px 44px rgba(14,26,74,.09)}
-.case-art{height:190px;display:grid;place-items:center;background:radial-gradient(circle at 50% 42%,#fff 0,#EEF2FD 72%,#E5EAF8 100%);position:relative}
-.case-art:after{content:"";position:absolute;inset:14px;border:1px solid rgba(36,69,220,.12);border-radius:18px;pointer-events:none}
-.case-art svg{width:116px;height:116px;fill:none;stroke:var(--blue);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
-.case-art .micro{stroke:#6C7DAE}
+.case-embed{height:620px;overflow:hidden;background:#fff;border-bottom:1px solid var(--line)}
+.case-embed iframe{display:block;width:100%;height:100%;border:0;background:#fff}
 .case-copy{padding:20px 22px 22px}
 .case-copy h3{font-size:18px;font-weight:800;margin-bottom:7px}
 .case-copy p{font-size:13px;line-height:1.8;color:var(--mut)}
 .case-tag{display:inline-block;margin-bottom:12px;padding:5px 10px;border-radius:30px;background:var(--tint);color:var(--blue);font-size:10px;font-weight:800}
-.case-link{display:inline-flex;margin-top:22px;align-items:center;gap:8px;color:var(--blue);font-size:14px;font-weight:800}
+.case-link{display:inline-flex;margin-top:18px;align-items:center;gap:8px;color:var(--blue);font-size:14px;font-weight:800}
 .post-link{display:inline-flex;margin-top:8px;color:var(--blue);font-size:12px;font-weight:800;border-bottom:1px solid currentColor;padding-bottom:3px}
 @media(min-width:900px){
  .clinic{padding:140px 0}
  .clinic-layout{grid-template-columns:1fr 1.1fr;gap:70px}
  .clinic-copy .h2{font-size:clamp(38px,4vw,58px)}
  .clinic-visual{border-radius:32px}
- .clinic-caption{right:22px;bottom:22px;font-size:13px;padding:12px 18px}
+ .clinic-video{height:660px}
  .case-gallery{padding:140px 0}
  .case-head{flex-direction:row;justify-content:space-between;align-items:flex-end;margin-bottom:42px}
- .case-grid{grid-template-columns:repeat(3,1fr);gap:18px}
- .case-art{height:240px}
+ .case-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
  .case-copy{padding:24px 26px 28px}
  .case-copy h3{font-size:21px}
  .case-copy p{font-size:14px}
+}
+@media(min-width:1200px){
+ .case-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .case-embed{height:650px}
 }
 
 </style>
@@ -402,14 +403,13 @@ html[lang=en] .big{letter-spacing:-.01em}
   <div class="w clinic-layout">
     <div class="clinic-copy rv">
       <div class="lbl" data-en="Inside the Clinic">من داخل العيادة</div>
-      <h2 class="h2" data-en="A closer look at the details of care">رؤية أدق لتفاصيل العناية</h2>
-      <p class="sub" data-en="A profile image prepared for the doctor's website, set in a modern dental-clinic environment. His stated professional focus is microscopic endodontics and endodontic microsurgery.">صورة تعريفية أُعدّت لموقع الدكتور ضمن بيئة عيادة أسنان حديثة. يتركز اختصاصه المهني المعلن على علاج الجذور المجهري والجراحة المجهرية اللبية.</p>
-      <a class="clinic-action" href="https://www.instagram.com/dr_essam_shaker/" target="_blank" rel="noopener" data-en="Visit the professional Instagram profile ↗">زيارة الحساب المهني على Instagram ↗</a>
+      <h2 class="h2" data-en="Clear treatment planning, before the first step">شرح واضح لخطة العلاج قبل البدء</h2>
+      <p class="sub" data-en="A public reel from Dr. Essam's account highlights an important part of daily practice: explaining the treatment plan to the patient before starting.">مقطع منشور من حساب الدكتور يوضح أهمية شرح خطة العلاج للمريض قبل البدء بالعمل، بوصفها جزءاً أساسياً من الممارسة اليومية.</p>
+      <a class="clinic-action" href="https://www.instagram.com/reel/DfM6rQdt45Q/" target="_blank" rel="noopener noreferrer" data-en="Watch the original clinic reel ↗">مشاهدة المقطع الأصلي على Instagram ↗</a>
     </div>
-    <figure class="clinic-visual rv" style="--d:.1s">
-      <img class="clinic-photo" src="img/essam-clinic.webp" alt="صورة تعريفية للدكتور عصام شاكر في بيئة عيادة أسنان" loading="lazy" decoding="async">
-      <figcaption class="clinic-caption" data-en="Dr. Essam Shaker · B.D.S.">د. عصام شاكر · B.D.S.</figcaption>
-    </figure>
+    <div class="clinic-visual clinic-video rv" style="--d:.1s">
+      <iframe src="https://www.instagram.com/reel/DfM6rQdt45Q/embed/" title="Dr. Essam Shaker explaining a treatment plan to a patient" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </div>
   </div>
 </section>
 
@@ -439,24 +439,45 @@ html[lang=en] .big{letter-spacing:-.01em}
 <section class="case-gallery" id="cases">
   <div class="w">
     <div class="case-head">
-      <div class="rv"><div class="lbl" data-en="Clinical Focus">مجالات العمل السريري</div><h2 class="h2" data-en="Microscopic treatment, explained visually">العلاج المجهري بصورة أوضح</h2></div>
-      <p class="sub rv" style="--d:.1s" data-en="These are illustrative diagrams of the doctor's stated specialty areas, not photographs of patient cases or treatment outcomes. Real case photographs can be added once approved for publication.">هذه رسوم توضيحية لمجالات الاختصاص المعلنة، وليست صوراً لحالات مرضى أو نتائج علاجية. يمكن إضافة صور الحالات الفعلية بعد اعتمادها للنشر.</p>
+      <div class="rv"><div class="lbl" data-en="Selected Clinical Cases">حالات سريرية مختارة</div><h2 class="h2" data-en="Real clinical work, from the doctor's own posts">حالات حقيقية من منشورات الدكتور</h2></div>
+      <p class="sub rv" style="--d:.1s" data-en="These public Instagram posts are embedded directly from the doctor's account, preserving the original images, captions and attribution.">تُعرض هذه المنشورات العامة مباشرة من حساب الدكتور على Instagram، مع الحفاظ على الصور والنصوص والسياق الأصلي دون تعديل.</p>
     </div>
     <div class="case-grid">
       <article class="case-card rv">
-        <div class="case-art"><svg viewBox="0 0 120 120" role="img" aria-label="Tooth and microscope illustration"><path d="M34 18c-13 0-21 10-20 25 1 15 8 24 11 39 2 11 5 22 11 22 8 0 7-29 15-29s7 29 15 29c7 0 10-11 12-22 3-15 10-24 11-39 1-15-7-25-20-25-9 0-13 5-18 5s-9-5-17-5Z"/><path d="M52 39v32m0-19 12 11m-12-11-9 10"/><path class="micro" d="M75 24h17m-9 0v10m-8 0h16l-5 11H80zM83 45v10m0 0-12 8m12-8 9 8"/></svg></div>
-        <div class="case-copy"><span class="case-tag" data-en="Illustrative diagram">رسم توضيحي</span><h3 data-en="Microscopic Endodontics">علاج الجذور المجهري</h3><p data-en="Magnified visualization supports detailed assessment and treatment of the root-canal system.">يساعد التكبير المجهري على رؤية تفاصيل نظام قنوات الجذر وتقييمها وعلاجها بدقة.</p></div>
+        <div class="case-embed">
+          <iframe src="https://www.instagram.com/p/DgQBDRXDfFf/embed/" title="Endodontic retreatment for LL7 with broken file retrieval" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+        <div class="case-copy">
+          <span class="case-tag" data-en="Endodontic Retreatment">إعادة علاج الجذور</span>
+          <h3 data-en="Broken File Retrieval in a Single Visit">استخراج أداة مكسورة وإكمال العلاج بجلسة واحدة</h3>
+          <p data-en="The post documents successful retrieval of a separated instrument and completion of endodontic retreatment in one visit.">يوثق المنشور استخراج أداة منفصلة وإكمال إعادة علاج الجذر في جلسة واحدة.</p>
+          <a class="case-link" href="https://www.instagram.com/p/DgQBDRXDfFf/" target="_blank" rel="noopener noreferrer" data-en="Open original case ↗">مشاهدة الحالة الأصلية ↗</a>
+        </div>
       </article>
       <article class="case-card rv" style="--d:.06s">
-        <div class="case-art"><svg viewBox="0 0 120 120" role="img" aria-label="Root canal retreatment illustration"><path d="M34 16c-12 0-19 10-18 24 1 14 7 23 10 38 2 12 5 25 12 25 8 0 7-29 15-29s7 29 15 29c7 0 10-13 12-25 3-15 9-24 10-38 1-14-6-24-18-24-9 0-13 5-19 5s-10-5-19-5Z"/><path d="M52 42v24m0 0-8 18m8-18 8 18"/><path class="micro" d="M86 29l-16 16m0 0 6 6m-6-6-6 6m6-6 3 15m-3-15-13 3"/></svg></div>
-        <div class="case-copy"><span class="case-tag" data-en="Illustrative diagram">رسم توضيحي</span><h3 data-en="Complex Root Canal Retreatment">إعادة علاج الجذور المعقدة</h3><p data-en="A focused approach to reassessing and managing previously treated root canals when retreatment is indicated.">إعادة تقييم قنوات الجذر المعالجة سابقاً والتعامل معها عند الحاجة إلى إعادة العلاج.</p></div>
+        <div class="case-embed">
+          <iframe src="https://www.instagram.com/p/DejucFLjXzW/embed/" title="Complex retreatment case with four-month follow-up" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+        <div class="case-copy">
+          <span class="case-tag" data-en="Complex Retreatment">إعادة علاج معقدة</span>
+          <h3 data-en="One Goal: Save the Tooth">هدف واحد: الحفاظ على السن</h3>
+          <p data-en="A multi-step retreatment case involving several clinical challenges, with a four-month follow-up documented in the post.">حالة إعادة علاج متعددة المراحل تضمنت تحديات سريرية مختلفة، مع متابعة موثقة بعد أربعة أشهر.</p>
+          <a class="case-link" href="https://www.instagram.com/p/DejucFLjXzW/" target="_blank" rel="noopener noreferrer" data-en="Open original case ↗">مشاهدة الحالة الأصلية ↗</a>
+        </div>
       </article>
       <article class="case-card rv" style="--d:.12s">
-        <div class="case-art"><svg viewBox="0 0 120 120" role="img" aria-label="Endodontic microsurgery illustration"><path d="M35 17c-12 0-20 10-19 24 1 14 8 24 11 39 2 11 5 23 12 23 8 0 7-28 15-28s7 28 15 28c7 0 10-12 12-23 3-15 10-25 11-39 1-14-7-24-19-24-8 0-13 5-19 5s-11-5-19-5Z"/><path d="M54 44v28m0 0-8 17m8-17 8 17"/><path class="micro" d="M80 77l16-14m-16 14 4 8m-4-8-9 1m25-15 7-1m-7 1 2-8"/></svg></div>
-        <div class="case-copy"><span class="case-tag" data-en="Illustrative diagram">رسم توضيحي</span><h3 data-en="Endodontic Microsurgery">الجراحة المجهرية اللبية</h3><p data-en="A specialist field focused on microsurgical procedures around the root tip when clinically appropriate.">مجال تخصصي يركز على الإجراءات الجراحية المجهرية حول ذروة الجذر عندما تستدعي الحالة ذلك.</p></div>
+        <div class="case-embed">
+          <iframe src="https://www.instagram.com/p/DZNZGsVjdmX/embed/" title="Three separated instruments retrieved using the Modified Tube Technique" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+        <div class="case-copy">
+          <span class="case-tag" data-en="Advanced Technique">تقنية علاجية متقدمة</span>
+          <h3 data-en="Modified Tube Technique">تقنية الأنبوب المعدّلة</h3>
+          <p data-en="The published case describes the successful retrieval of three separated instruments from the roots of a first molar.">يعرض المنشور استخراج ثلاث أدوات مكسورة من جذور الطاحن الأول باستخدام التقنية المذكورة.</p>
+          <a class="case-link" href="https://www.instagram.com/p/DZNZGsVjdmX/" target="_blank" rel="noopener noreferrer" data-en="Open original case ↗">مشاهدة الحالة الأصلية ↗</a>
+        </div>
       </article>
     </div>
-    <a class="case-link" href="https://www.instagram.com/dr_essam_shaker/" target="_blank" rel="noopener" data-en="View the doctor's Instagram posts ↗">مشاهدة منشورات الدكتور على Instagram ↗</a>
+    <a class="case-link" href="https://www.instagram.com/dr_essam_shaker/" target="_blank" rel="noopener noreferrer" data-en="Explore more clinical posts ↗">استعراض المزيد من الحالات على Instagram ↗</a>
   </div>
 </section>
 
