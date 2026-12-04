@@ -65,3 +65,5 @@ Added a separate Advanced Endodontics section with six additional original Insta
 - DTAx37-DP7- (2 January 2026): A reel identifying accurate radiographs, clinical expertise and microscope use as elements of successful root canal obturation.
 
 The post DYfdHM7jfYI was not added to the portfolio because its visible caption only identifies Vienna, Austria; it does not establish a course, conference or professional credential. The remaining Story Highlights and several older grid posts were not used because Instagram's login wall prevented verification of their contents.
+
+Deployment note: the advanced clinical portfolio update is included in `index.html`. A fresh Pages deployment was triggered after a transient duplicate-artifact issue in the prior Actions run.
