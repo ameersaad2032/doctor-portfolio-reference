@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
   pages: write
   id-token: write
 
@@ -34,20 +34,6 @@ jobs:
 
       - name: Download and localize every front-end asset
         run: python scripts/sync_assets.py
-
-      - name: Commit vendored assets to the repository
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add index.html assets img
-          if git diff --cached --quiet; then
-            echo "All vendored assets are already up to date."
-          else
-            git commit -m "Vendor original website assets"
-            git push origin HEAD:main
-          fi
 
       - name: Build static Pages directory
         run: |
