@@ -1,29 +1,39 @@
-# Doctor Portfolio Reference — faithful reconstruction
+# Doctor Portfolio Reference — faithful front-end reconstruction
 
-This repository now uses the HTML source supplied for the original Doctor Portfolio demo.
+This repository is a static front-end reconstruction based on the HTML source supplied for the original Doctor Portfolio demo.
 
-## What is preserved
-- Original Arabic RTL layout and English LTR language toggle
-- Original blue palette, typography, spacing, and section order
-- Desktop and mobile layouts
-- Original scroll and reveal motion using GSAP, ScrollTrigger, and Lenis
-- Original section content, cards, timeline, navigation, and footer
+## What is included
 
-## Run locally
-Open `index.html` in a browser. No build step is required.
+- The original Arabic RTL and English LTR page structure and copy.
+- The original inline CSS, colour tokens, typography rules, responsive breakpoints, spacing and layout.
+- The original interaction code: language switch, mobile menu, smooth scrolling, sticky header and booking bar, counters, reveal effects, scroll-driven FRCP moment, journey timeline and footer animation.
+- Locally vendored images, font files, font stylesheet and animation libraries. The Pages workflow downloads and validates these assets, then commits them into this repository.
+- A generated `assets/manifest.json` with each downloaded asset's source URL, size and SHA-256 hash.
 
-## Assets
-The supplied source referenced images, fonts, and animation libraries in the original demo's `assets/` and `img/` folders. Those references are now absolute URLs to the original demo host so the page can use the same source assets:
+## Local preview
+
+Open `index.html` through a local static server (for example, VS Code Live Server). The project has no build framework or server-side application.
+
+## Asset maintenance
+
+The source assets are fetched from:
 `https://mohammedaliweb.com/demo/doctor/`
 
-This means the visual copy currently depends on those files remaining publicly accessible at the original host. To make the repository fully self-contained, copy the authorized original image, font, and library files into this repository and change the URLs to local paths.
+Run:
+`python scripts/sync_assets.py`
 
-## Details to replace before production
-The source contains demo placeholders, including phone number `0770 000 0000` and several `#demo` links. Replace these with verified contact details and destinations before publishing for real patients.
+The script downloads all HTML-linked assets, follows CSS `url()` and `@import` dependencies, rewrites references to local paths, and fails if a local resource is missing or a remote asset reference remains.
 
-## GitHub Pages
-The Pages workflow is active and deploys automatically on pushes to `main` (and can be run manually from Actions). In repository settings, ensure Pages uses **GitHub Actions** as its deployment source.
+The GitHub Pages workflow runs this script on each push to `main`, commits the vendored assets, and deploys the self-contained static site.
 
-## Project structure
-- `index.html` — original page markup, CSS, and JavaScript
-- `.github/workflows/pages.yml` — automatic GitHub Pages deployment
+## Original demo placeholders retained intentionally
+
+The supplied source contains placeholder contact and destination links (including `0770 000 0000` and `#demo`). They are preserved to avoid inventing the doctor's real phone, WhatsApp, map, or social profile. Replace them with verified details before using the site for actual patient bookings.
+
+## Scope
+
+This is a front-end copy of the supplied static page. It does not include any private server code, database, booking backend, or private integrations from the original host.
+
+## Deployment
+
+GitHub Pages deploys automatically through `.github/workflows/pages.yml`.
