@@ -22,7 +22,7 @@ This means the visual copy currently depends on those files remaining publicly a
 The source contains demo placeholders, including phone number `0770 000 0000` and several `#demo` links. Replace these with verified contact details and destinations before publishing for real patients.
 
 ## GitHub Pages
-The Pages workflow is opt-in. In repository settings, set Pages to use **GitHub Actions**, then add an Actions variable named `ENABLE_GITHUB_PAGES` with value `true` to allow deployment.
+The Pages workflow is active and deploys automatically on pushes to `main` (and can be run manually from Actions). In repository settings, ensure Pages uses **GitHub Actions** as its deployment source.
 
 ## Project structure
 - `index.html` — original page markup, CSS, and JavaScript
