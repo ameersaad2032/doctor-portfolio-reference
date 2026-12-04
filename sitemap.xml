@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://ameersaad2032.github.io/doctor-portfolio-reference/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://ameersaad2032.github.io/doctor-portfolio-reference/about.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://ameersaad2032.github.io/doctor-portfolio-reference/treatments.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://ameersaad2032.github.io/doctor-portfolio-reference/cases.html</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://ameersaad2032.github.io/doctor-portfolio-reference/activities.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://ameersaad2032.github.io/doctor-portfolio-reference/clinic.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://ameersaad2032.github.io/doctor-portfolio-reference/contact.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://ameersaad2032.github.io/doctor-portfolio-reference/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+<url><loc>https://ameersaad2032.github.io/doctor-portfolio-reference/about.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://ameersaad2032.github.io/doctor-portfolio-reference/clinic.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://ameersaad2032.github.io/doctor-portfolio-reference/treatments.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+<url><loc>https://ameersaad2032.github.io/doctor-portfolio-reference/cases.html</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+<url><loc>https://ameersaad2032.github.io/doctor-portfolio-reference/journey.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://ameersaad2032.github.io/doctor-portfolio-reference/education.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+<url><loc>https://ameersaad2032.github.io/doctor-portfolio-reference/advanced.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://ameersaad2032.github.io/doctor-portfolio-reference/contact.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>
