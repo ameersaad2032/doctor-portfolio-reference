@@ -21,7 +21,7 @@ Contact details and profile information should be reconfirmed with the doctor be
 
 ## Visual assets
 
-The current hero and specialty visuals are original vector illustrations of a dental operating microscope. They are temporary visual substitutes, not photographs of the doctor. Replace them with doctor-approved portrait and clinical photographs when supplied.
+The hero uses the doctor's supplied portrait in transparent WebP format. The specialty feature retains an original vector illustration of a dental operating microscope. Additional clinical photographs can be added after approval.
 
 ## Preview
 
