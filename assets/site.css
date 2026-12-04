@@ -63,7 +63,7 @@ h1,h2,h3{letter-spacing:-.6px}
 .intro-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:65px;align-items:start}
 .intro-quote{font-size:clamp(25px,3.1vw,42px);line-height:1.65;font-weight:800}
 .intro-quote em{font-style:normal;color:var(--blue)}
-.body-copy{font-size:14px;line-height:2.1;color:var(--muted)}
+.section-title{font-size:clamp(28px,3.4vw,40px);line-height:1.4;margin:0 0 15px}\n.body-copy{font-size:14px;line-height:2.1;color:var(--muted)}
 .inline-link{display:inline-flex;align-items:center;gap:8px;color:var(--blue);font-size:12px;font-weight:800;margin-top:15px}
 .inline-link:after{content:"↖";font-size:16px;transition:transform .25s}
 .inline-link:hover:after{transform:translate(-3px,-3px)}
