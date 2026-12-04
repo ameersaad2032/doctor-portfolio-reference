@@ -21,7 +21,7 @@ Contact details and profile information should be reconfirmed with the doctor be
 
 ## Visual assets
 
-The hero uses the doctor's supplied portrait in transparent WebP format. The specialty feature retains an original vector illustration of a dental operating microscope. Additional clinical photographs can be added after approval.
+The hero uses the doctor's supplied portrait in transparent WebP format. The clinic section uses a prepared profile image in a modern dental-clinic setting. The clinical-focus gallery uses clearly labelled SVG diagrams, not patient case photographs or treatment outcomes. Replace these diagrams with doctor-approved clinical photographs only after publication consent.
 
 ## Preview
 
