@@ -40,3 +40,14 @@ https://www.instagram.com/dr_essam_shaker/
 This project is a front-end portfolio site. It does not include a booking database or online appointment-management backend.
 
 Contact phone numbers and the detailed clinic address currently shown on the website were retained from the existing site content and should be reconfirmed by the doctor before launch; the public Instagram material reviewed confirms Baghdad as the location but does not independently verify every contact detail.
+
+## Additional verified Instagram material added
+
+The extended clinical gallery embeds these additional public posts directly from the doctor's Instagram account:
+- DgS4zOTtjhL — complex root canal filling completed in one session using a dental microscope.
+- DgARYeojYD- — endodontic retreatment for LL8 and LL7.
+- DfZrNruNha0 — retreatment of complex root canal fillings.
+- DezPc5MDSdw — a case captioned as a broken file in U7; no outcome is inferred in the website copy.
+- DcTr8IyDfuD — following the protocol and mimicking natural anatomy.
+
+The professional profile bio also lists B.D.S., M.Sc. Endodontics, and membership in the Iraqi Endodontic Society; these are reflected in the biography and timeline. The public post DYxxeu1jdfX announces a scientific day by the Iraqi Dental Association – Dhi Qar Branch, featuring Verti Prep Live Demo and Endo Live Demo on 30 May 2026, and is linked in the scientific activity timeline.
