@@ -258,7 +258,7 @@ html[lang=en] .big{letter-spacing:-.01em}
   .sc:hover .more{opacity:1;transform:none}
 
   .jour{padding:120px 0 130px;background:var(--soft)}
-  .tl{display:grid;grid-template-columns:repeat(5,1fr);margin-top:70px;padding-right:0}
+  .tl{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));margin-top:70px;padding-right:0}
   .tl .track,.tl .fill{right:0;left:0;top:84px;bottom:auto;width:auto;height:2px}
   .tl .fill{transform-origin:right;transform:scaleX(0)}
   .ti{padding:0 0 0 20px}
@@ -338,6 +338,28 @@ html[lang=en] .big{letter-spacing:-.01em}
  .case-embed{height:650px}
 }
 
+/* Additional original clinical posts */
+.more-gallery{padding:100px 0 110px;background:var(--soft)}
+.more-gallery .case-head{margin-bottom:28px}
+.more-grid{display:grid;grid-template-columns:1fr;gap:18px}
+.more-grid .case-card{background:#fff}
+.more-grid .case-embed{height:570px}
+.more-gallery>.w>.case-link{margin-top:26px}
+@media(min-width:900px){
+ .more-gallery{padding:130px 0}
+ .more-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+ .more-grid .case-embed{height:600px}
+}
+@media(min-width:1200px){
+ .more-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .more-grid .case-embed{height:620px}
+}
+@media(min-width:900px) and (max-width:1199px){
+ .tl{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:36px}
+ .tl .track,.tl .fill{display:none}
+ .ti{padding-right:24px}
+ .ti:before{right:0;top:7px}
+}
 </style>
 </head>
 <body>
@@ -363,17 +385,17 @@ html[lang=en] .big{letter-spacing:-.01em}
 <main>
 <!-- HERO -->
 <section class="hero" id="top">
-  <div class="kick" data-en="B.D.S. Dentist · Microscopic Endodontist">طبيب أسنان · اختصاص علاج الجذور المجهري</div>
+  <div class="kick" data-en="B.D.S. · M.Sc. Endodontics · Microscopic Endodontist">طبيب أسنان · ماجستير علاج الجذور · اختصاص علاج الجذور المجهري</div>
   <div class="mast" data-par="-0.18"><h1><span class="fit" data-fit=".94,.78" data-en="Essam Shaker">عصام شاكر</span></h1></div>
   <img class="doc" src="img/essam-shaker.webp" alt="د. عصام شاكر" fetchpriority="high" decoding="async">
   <div class="shade"></div>
   <div class="hinfo">
-    <small data-en="Dr. Essam Shaker · &lt;b&gt;B.D.S.&lt;/b&gt;">د. عصام شاكر · <b>B.D.S.</b></small>
+    <small data-en="Dr. Essam Shaker · &lt;b&gt;B.D.S. · M.Sc. Endodontics&lt;/b&gt;">د. عصام شاكر · <b>B.D.S. · M.Sc. Endodontics</b></small>
     <h2 data-en="Microscopic Endodontics&lt;br&gt;&amp; Endodontic Microsurgery">علاج الجذور المجهري<br>والجراحة المجهرية اللبية</h2>
     <div class="hcta"><a href="#contact" class="btn btn-b" data-en="Book an appointment">احجز موعدك</a><a href="https://wa.me/9647730700079" target="_blank" rel="noopener" class="wa" aria-label="واتساب"><svg class="ico"><use href="#i-wa"></use></svg></a></div>
   </div>
   <div class="hside r"><small data-en="Dr. Essam Shaker">د. عصام شاكر</small><h2 data-en="Microscopic Endodontics&lt;br&gt;&amp; Endodontic Microsurgery">علاج الجذور المجهري<br>والجراحة المجهرية اللبية</h2><a href="#contact" class="btn btn-b" data-en="Book an appointment">احجز موعدك</a></div>
-  <div class="hside l"><b>B.D.S. · MICROSCOPIC ENDODONTIST</b><p data-en="Member of Endo Leaders Show. Focused on microscopic root canal treatment and endodontic microsurgery.">عضو في Endo Leaders Show. يركز عمله على علاج الجذور المجهري والجراحة المجهرية اللبية.</p></div>
+  <div class="hside l"><b>B.D.S. · M.SC. ENDODONTICS</b><p data-en="Member of the Iraqi Endodontic Society and Endo Leaders Show. Focused on microscopic root canal treatment and endodontic microsurgery.">عضو في الجمعية العراقية لعلاج الجذور وEndo Leaders Show. يركز عمله على علاج الجذور المجهري والجراحة المجهرية اللبية.</p></div>
 </section>
 
 <!-- ABOUT -->
@@ -384,15 +406,15 @@ html[lang=en] .big{letter-spacing:-.01em}
     <div class="sig" data-en="Microscopic Endodontics · Endodontic Microsurgery">علاج الجذور المجهري · الجراحة المجهرية اللبية</div>
   </div>
   <div>
-    <p class="sub bio rv" data-en="Dr. Essam Shaker is a B.D.S. dentist whose profile identifies him as a Microscopic Endodontist with a focus on Endodontics Microsurgery. His published clinical content includes complex root canal treatment and retreatment, and explaining the treatment plan to patients before starting.">د. عصام شاكر طبيب أسنان (B.D.S.)، ويعرّف حسابه المهني اختصاصه بعلاج الجذور المجهري والجراحة المجهرية اللبية. تتضمن الحالات المنشورة علاج وإعادة علاج الجذور المعقدة، وشرح خطة العلاج للمريض قبل البدء.</p>
+    <p class="sub bio rv" data-en="Dr. Essam Shaker is listed in his professional profile as a B.D.S. dentist with an M.Sc. in Endodontics, a Microscopic Endodontist, and a member of the Iraqi Endodontic Society. His published clinical content includes complex root canal treatment and retreatment, microscope-assisted procedures, and treatment planning.">د. عصام شاكر طبيب أسنان حاصل على B.D.S. وماجستير في علاج الجذور وفق النبذة المهنية لحسابه، ويعرّف نفسه باختصاص علاج الجذور المجهري، كما يذكر عضويته في الجمعية العراقية لعلاج الجذور. تتضمن منشوراته حالات علاج وإعادة علاج الجذور المعقدة والإجراءات باستخدام المجهر وتخطيط العلاج.</p>
     <div class="stats rv" style="--d:.1s">
       <div><b class="sm">B.D.S.</b><span data-en="Dentist">طبيب أسنان</span></div>
       <div><b class="sm">MICRO</b><span data-en="Microscopic Endodontics">علاج الجذور المجهري</span></div>
       <div><b class="sm">ENDO</b><span data-en="Endodontic Microsurgery">الجراحة المجهرية اللبية</span></div>
     </div>
     <div class="roles rv" style="--d:.2s">
-      <div data-en="Professional membership&lt;span&gt;@endo_leaders_show&lt;/span&gt;">عضوية مهنية<span>@endo_leaders_show</span></div>
-      <div data-en="Scientific lecture&lt;span&gt;Separated Instrument Dilemma · Karbala&lt;/span&gt;">محاضرة علمية<span>Separated Instrument Dilemma · كربلاء</span></div>
+      <div data-en="Professional memberships&lt;span&gt;Iraqi Endodontic Society · @endo_leaders_show&lt;/span&gt;">عضويات مهنية<span>الجمعية العراقية لعلاج الجذور · @endo_leaders_show</span></div>
+      <div data-en="Scientific activity&lt;span&gt;Verti Prep &amp; Endo Live Demo · Dhi Qar · 2026&lt;/span&gt;">نشاط علمي<span>Verti Prep وEndo Live Demo · ذي قار · ٢٠٢٦</span></div>
     </div>
   </div>
 </section>
@@ -481,16 +503,85 @@ html[lang=en] .big{letter-spacing:-.01em}
   </div>
 </section>
 
+<!-- MORE CLINICAL WORK -->
+<section class="more-gallery" id="more-cases">
+  <div class="w">
+    <div class="case-head">
+      <div class="rv"><div class="lbl" data-en="More from Clinical Practice">المزيد من الممارسة السريرية</div><h2 class="h2" data-en="Microscope work &amp; complex endodontic cases">العمل بالمجهر وحالات علاج الجذور المعقدة</h2></div>
+      <p class="sub rv" style="--d:.1s" data-en="A further selection of original public posts, covering microscope-assisted treatment, retreatment, instrument cases and clinical protocol.">مجموعة إضافية من المنشورات الأصلية العامة، تتناول العلاج باستخدام المجهر وإعادة العلاج وحالات الأدوات المكسورة والبروتوكول السريري.</p>
+    </div>
+    <div class="more-grid">
+      <article class="case-card rv">
+        <div class="case-embed">
+          <iframe src="https://www.instagram.com/reel/DgS4zOTtjhL/embed/" title="Complex root canal obturation in one session using a dental microscope" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+        <div class="case-copy">
+          <span class="case-tag" data-en="Microscope-Assisted Treatment">علاج باستخدام المجهر</span>
+          <h3 data-en="Complex Root Canal Filling in One Session">إكمال حشوة جذر معقدة بجلسة واحدة</h3>
+          <p data-en="The original reel describes completing a complex root canal filling in one session using a dental microscope.">يذكر وصف المقطع إكمال حشوة جذر معقدة بجلسة واحدة باستخدام جهاز المجهر.</p>
+          <a class="case-link" href="https://www.instagram.com/reel/DgS4zOTtjhL/" target="_blank" rel="noopener noreferrer" data-en="Watch original reel ↗">مشاهدة المقطع الأصلي ↗</a>
+        </div>
+      </article>
+      <article class="case-card rv" style="--d:.05s">
+        <div class="case-embed">
+          <iframe src="https://www.instagram.com/p/DgARYeojYD-/embed/" title="Endodontic retreatment for LL8 and LL7" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+        <div class="case-copy">
+          <span class="case-tag" data-en="Endodontic Retreatment">إعادة علاج الجذور</span>
+          <h3 data-en="Retreatment for LL8 &amp; LL7">إعادة علاج الجذور للضرسين LL8 وLL7</h3>
+          <p data-en="The post describes a retreatment case and emphasizes following the established treatment protocol.">يعرض المنشور حالة إعادة علاج للضرسين LL8 وLL7، مع التأكيد على اتباع البروتوكول العلاجي.</p>
+          <a class="case-link" href="https://www.instagram.com/p/DgARYeojYD-/" target="_blank" rel="noopener noreferrer" data-en="Open original case ↗">مشاهدة الحالة الأصلية ↗</a>
+        </div>
+      </article>
+      <article class="case-card rv" style="--d:.1s">
+        <div class="case-embed">
+          <iframe src="https://www.instagram.com/reel/DfZrNruNha0/embed/" title="Retreatment of complex root canal fillings" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+        <div class="case-copy">
+          <span class="case-tag" data-en="Complex Retreatment">إعادة علاج معقدة</span>
+          <h3 data-en="Complex Root Canal Retreatment">إعادة علاج حشوات الجذور المعقدة</h3>
+          <p data-en="A clinical reel from the doctor's account about retreatment of complex root canal fillings.">مقطع سريري منشور عن إعادة علاج حشوات الجذور المعقدة.</p>
+          <a class="case-link" href="https://www.instagram.com/reel/DfZrNruNha0/" target="_blank" rel="noopener noreferrer" data-en="Watch original reel ↗">مشاهدة المقطع الأصلي ↗</a>
+        </div>
+      </article>
+      <article class="case-card rv">
+        <div class="case-embed">
+          <iframe src="https://www.instagram.com/p/DezPc5MDSdw/embed/" title="Broken instrument case in U7" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+        <div class="case-copy">
+          <span class="case-tag" data-en="Instrument Case">حالة أداة مكسورة</span>
+          <h3 data-en="A Broken File in U7">حالة أداة مكسورة في U7</h3>
+          <p data-en="The original caption identifies the case as another broken file in U7; no additional treatment outcome is inferred here.">يصف المنشور الحالة بأنها أداة مكسورة أخرى في U7، دون افتراض نتيجة علاجية غير مذكورة.</p>
+          <a class="case-link" href="https://www.instagram.com/p/DezPc5MDSdw/" target="_blank" rel="noopener noreferrer" data-en="Open original case ↗">مشاهدة الحالة الأصلية ↗</a>
+        </div>
+      </article>
+      <article class="case-card rv" style="--d:.05s">
+        <div class="case-embed">
+          <iframe src="https://www.instagram.com/p/DcTr8IyDfuD/embed/" title="Following protocol and mimicking natural anatomy" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+        <div class="case-copy">
+          <span class="case-tag" data-en="Clinical Protocol">البروتوكول السريري</span>
+          <h3 data-en="Following the Protocol, Mimicking Nature">اتباع البروتوكول ومحاكاة التشريح الطبيعي</h3>
+          <p data-en="The original caption highlights following the protocol and mimicking natural anatomy.">يركز وصف المنشور على اتباع البروتوكول ومحاكاة التشريح الطبيعي.</p>
+          <a class="case-link" href="https://www.instagram.com/p/DcTr8IyDfuD/" target="_blank" rel="noopener noreferrer" data-en="Open original post ↗">مشاهدة المنشور الأصلي ↗</a>
+        </div>
+      </article>
+    </div>
+    <a class="case-link" href="https://www.instagram.com/dr_essam_shaker/" target="_blank" rel="noopener noreferrer" data-en="Explore all public posts ↗">استعراض جميع المنشورات العامة ↗</a>
+  </div>
+</section>
+
 <!-- JOURNEY -->
 <section class="jour" id="journey"><div class="w">
   <div class="rv"><div class="lbl" data-en="Professional Practice">الممارسة المهنية</div><h2 class="h2" data-en="Specialty &amp; Scientific Activity">التخصص والنشاط العلمي</h2></div>
   <div class="tl" id="tl">
     <div class="track"></div><div class="fill" id="tlf"></div>
-    <div class="ti"><b data-en="B.D.S.">B.D.S.</b><h4 data-en="Dentist">طبيب أسنان</h4><p data-en="Degree stated in the professional Instagram biography.">المؤهل المذكور في النبذة المهنية للحساب.</p></div>
+    <div class="ti"><b data-en="B.D.S. / M.Sc.">B.D.S. / M.Sc.</b><h4 data-en="Dental &amp; Endodontic Education">التأهيل في طب الأسنان وعلاج الجذور</h4><p data-en="B.D.S. and M.Sc. in Endodontics, as listed in the professional profile.">بكالوريوس طب الأسنان وماجستير علاج الجذور، وفق النبذة المهنية.</p></div>
     <div class="ti"><b data-en="MICRO">MICRO</b><h4 data-en="Microscopic Endodontics">علاج الجذور المجهري</h4><p data-en="Professional specialty stated in the account biography.">الاختصاص المذكور في النبذة التعريفية.</p></div>
     <div class="ti"><b data-en="ENDO">ENDO</b><h4 data-en="Endodontic Microsurgery">الجراحة المجهرية اللبية</h4><p data-en="Professional focus stated in the account biography.">مجال مهني مذكور في النبذة التعريفية.</p></div>
-    <div class="ti"><b data-en="MEMBER">MEMBER</b><h4 data-en="Endo Leaders Show">عضو في Endo Leaders Show</h4><p data-en="Membership link listed in the doctor's Instagram biography.">عضوية مرتبطة بالحساب المذكور في النبذة المهنية.</p></div>
+    <div class="ti"><b data-en="MEMBER">MEMBER</b><h4 data-en="Iraqi Endodontic Society &amp; Endo Leaders Show">الجمعية العراقية لعلاج الجذور وEndo Leaders Show</h4><p data-en="Professional memberships listed in the public Instagram biography.">عضويات مهنية مذكورة في النبذة العامة للحساب.</p></div>
     <div class="ti"><b data-en="2025">٢٠٢٥</b><h4 data-en="Separated Instrument Dilemma">Separated Instrument Dilemma</h4><p data-en="A lecture at Al-Hurr Al-Riyahi Specialized Dental Center · Karbala.">محاضرة في مركز الحر الرياحي التخصصي لطب الأسنان · كربلاء.</p><a class="post-link" href="https://www.instagram.com/p/DRpYF6ZDONu/" target="_blank" rel="noopener" data-en="Watch the lecture post ↗">مشاهدة منشور المحاضرة ↗</a></div>
+    <div class="ti"><b data-en="2026">٢٠٢٦</b><h4 data-en="Verti Prep &amp; Endo Live Demo">Verti Prep وEndo Live Demo</h4><p data-en="A scientific day by the Iraqi Dental Association – Dhi Qar Branch, featuring Dr. Ali Mueen and Dr. Essam Shaker · 30 May 2026.">يوم علمي نظمته نقابة أطباء الأسنان فرع ذي قار، بمشاركة د. علي معين ود. عصام شاكر · ٣٠ أيار ٢٠٢٦.</p><a class="post-link" href="https://www.instagram.com/p/DYxxeu1jdfX/" target="_blank" rel="noopener noreferrer" data-en="View the event announcement ↗">مشاهدة إعلان الفعالية ↗</a></div>
   </div>
 </div></section>
 
