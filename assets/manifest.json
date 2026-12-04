@@ -1,6 +1,6 @@
 {
   "source_page": "https://mohammedaliweb.com/demo/doctor/",
-  "generated_at_utc": "2026-12-04T11:54:46Z",
+  "generated_at_utc": "2026-12-04T12:11:37Z",
   "assets": {
     "assets/fonts/rakkas-400-arabic.woff2": {
       "source": "https://mohammedaliweb.com/demo/doctor/assets/fonts/rakkas-400-arabic.woff2",
@@ -8,11 +8,11 @@
       "sha256": "01ac7bf284ff135d9df19312dfdead024b3b27ddb7452ef6471f6cfcf9994e51",
       "content_type": "font/woff2"
     },
-    "img/dental-microscope-hero.svg": {
-      "source": "https://mohammedaliweb.com/demo/doctor/img/dental-microscope-hero.svg",
-      "bytes": 3351,
-      "sha256": "6da641abcca9e575ab5ee83badf40e1e1bc479d523912e82ce99838bb7030593",
-      "content_type": "image/svg+xml"
+    "img/essam-shaker.webp": {
+      "source": "https://mohammedaliweb.com/demo/doctor/img/essam-shaker.webp",
+      "bytes": 18968,
+      "sha256": "722bcb225779137b91875781c4ee27009c249b2ebff9a0610af28b25dd48d8d4",
+      "content_type": "image/webp"
     },
     "assets/fonts.css": {
       "source": "https://mohammedaliweb.com/demo/doctor/assets/fonts.css",
