@@ -53,3 +53,15 @@ The extended clinical gallery embeds these additional public posts directly from
 The professional profile bio also lists B.D.S., M.Sc. Endodontics, and membership in the Iraqi Endodontic Society; these are reflected in the biography and timeline. The public post DYxxeu1jdfX announces a scientific day by the Iraqi Dental Association – Dhi Qar Branch, featuring Verti Prep Live Demo and Endo Live Demo on 30 May 2026, and is linked in the scientific activity timeline.
 
 The extended gallery uses lazy-loaded Instagram embeds and responsive card grids so the original public posts remain attributed to the doctor's account while limiting initial page loading.
+
+## Advanced endodontic cases and clinical approach
+
+Added a separate Advanced Endodontics section with six additional original Instagram embeds:
+- DYFb6PEDbzM (8 May 2026): Dealing with surprising endodontic anatomy.
+- DXhdzuUDa9P (24 April 2026): Endo-quadrant rehabilitation; the caption describes retreatment, MTA management of open apices, and selected molar canals.
+- DVY4N1mDIrw (2 March 2026): Single-visit retreatment and adherence to protocol.
+- DUdvM9CjTAE (7 February 2026): Separated instrument retrieval and retreatment using a dental microscope in one visit.
+- DU5hqHfjWha (18 February 2026): A reflective post about endodontic learning and challenges, including a thank-you to Dr. Zaher Al-Taqi.
+- DTAx37-DP7- (2 January 2026): A reel identifying accurate radiographs, clinical expertise and microscope use as elements of successful root canal obturation.
+
+The post DYfdHM7jfYI was not added to the portfolio because its visible caption only identifies Vienna, Austria; it does not establish a course, conference or professional credential. The remaining Story Highlights and several older grid posts were not used because Instagram's login wall prevented verification of their contents.
