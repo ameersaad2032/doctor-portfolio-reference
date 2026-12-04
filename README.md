@@ -1,27 +1,29 @@
-# Doctor Portfolio Reference
+# Doctor Portfolio Reference — faithful reconstruction
 
-A responsive Arabic-first doctor portfolio website, built with plain HTML, CSS, and JavaScript.
+This repository now uses the HTML source supplied for the original Doctor Portfolio demo.
 
-## Included
-- Arabic RTL layout with an English LTR language toggle
-- Responsive desktop, tablet, and mobile navigation
-- Doctor introduction, credentials, professional milestones, specialties, and contact sections
-- Subtle scroll-reveal motion and active section navigation
-- Accessible semantic structure and reduced-motion support
+## What is preserved
+- Original Arabic RTL layout and English LTR language toggle
+- Original blue palette, typography, spacing, and section order
+- Desktop and mobile layouts
+- Original scroll and reveal motion using GSAP, ScrollTrigger, and Lenis
+- Original section content, cards, timeline, navigation, and footer
 
 ## Run locally
-Open \`index.html\` in a browser. No build step or package installation is required.
+Open `index.html` in a browser. No build step is required.
 
-## Before publishing
-Please review and confirm all professional details, qualifications, dates, clinic address, opening days, and contact information. The phone number currently appears as a placeholder (0770 000 0000). Replace it and update the \`tel:\` links before launch.
+## Assets
+The supplied source referenced images, fonts, and animation libraries in the original demo's `assets/` and `img/` folders. Those references are now absolute URLs to the original demo host so the page can use the same source assets:
+`https://mohammedaliweb.com/demo/doctor/`
 
-The portrait image URLs currently point to the supplied reference demo. Replace them with photographs that you own or are authorized to publish, ideally stored locally in an \`assets/\` directory.
+This means the visual copy currently depends on those files remaining publicly accessible at the original host. To make the repository fully self-contained, copy the authorized original image, font, and library files into this repository and change the URLs to local paths.
+
+## Details to replace before production
+The source contains demo placeholders, including phone number `0770 000 0000` and several `#demo` links. Replace these with verified contact details and destinations before publishing for real patients.
 
 ## GitHub Pages
-A deployment workflow is included in \`.github/workflows/pages.yml\`. In the repository settings, set Pages to use **GitHub Actions** as the build and deployment source. Pushes to \`main\` will then trigger deployment.
+The Pages workflow is opt-in. In repository settings, set Pages to use **GitHub Actions**, then add an Actions variable named `ENABLE_GITHUB_PAGES` with value `true` to allow deployment.
 
 ## Project structure
-- \`index.html\` — page content and semantic structure
-- \`styles.css\` — layout, typography, responsive behavior, and motion
-- \`script.js\` — language toggle, navigation, and scroll interactions
-- \`.github/workflows/pages.yml\` — GitHub Pages deployment
+- `index.html` — original page markup, CSS, and JavaScript
+- `.github/workflows/pages.yml` — optional GitHub Pages deployment
