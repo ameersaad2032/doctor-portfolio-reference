@@ -26,4 +26,4 @@ The Pages workflow is active and deploys automatically on pushes to `main` (and 
 
 ## Project structure
 - `index.html` — original page markup, CSS, and JavaScript
-- `.github/workflows/pages.yml` — optional GitHub Pages deployment
+- `.github/workflows/pages.yml` — automatic GitHub Pages deployment
