@@ -2,7 +2,7 @@ addEventListener("DOMContentLoaded",function(){
   var html=document.documentElement, body=document.body;
   var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
   var desk=function(){return innerWidth>=900;};
-  var AR='٠١٢٣٤٥٦٧٨٩', ar=function(n){return document.documentElement.lang==='en'?String(n):String(n).replace(/\\d/g,function(d){return AR[d];});};
+  var AR='٠١٢٣٤٥٦٧٨٩', ar=function(n){return document.documentElement.lang==='en'?String(n):String(n).replace(/\d/g,function(d){return AR[d];});};
   var tr=document.querySelectorAll('[data-en]'), lngBtn=document.getElementById('lng');
   tr.forEach(function(el){el._ar=el.innerHTML;});
   var TITLE={ar:document.title,en:body.getAttribute('data-title-en')||'Dr. Essam Shaker — Microscopic Endodontist'};
