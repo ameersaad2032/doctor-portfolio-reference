@@ -460,51 +460,7 @@ addEventListener("DOMContentLoaded",function(){
     }
   }
 
-  /* navigation + accessible mobile menu */
-  var html = document.documentElement;
-  var menuButton = document.getElementById('mb');
-  var menuPanel = document.getElementById('ov');
-
-  function closeMenu(){
-    html.classList.remove('menu-open');
-    menuButton.setAttribute('aria-expanded', 'false');
-  }
-
-  menuButton.setAttribute('aria-controls', 'ov');
-  menuButton.setAttribute('aria-expanded', 'false');
-  menuButton.addEventListener('click', function(){
-    var open = html.classList.toggle('menu-open');
-    menuButton.setAttribute('aria-expanded', String(open));
-  });
-
-  // Delegation covers desktop navigation, the mobile overlay and booking links.
-  document.addEventListener('click', function(e){
-    var a = e.target.closest('a[href^="#"]');
-    if (!a) return;
-
-    var id = a.getAttribute('href');
-    if (!id || id === '#') return;
-
-    var target = document.getElementById(decodeURIComponent(id.slice(1)));
-    if (!target) return;
-
-    e.preventDefault();
-    closeMenu();
-
-    if (lenis && typeof lenis.scrollTo === 'function'){
-      try {
-        lenis.scrollTo(target, { offset: id === '#top' ? 0 : -70 });
-        return;
-      } catch (err) {
-        // Fall through to native scrolling if Lenis is unavailable or fails.
-      }
-    }
-    target.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
-  });
-
-  document.addEventListener('keydown', function(e){
-    if (e.key === 'Escape') closeMenu();
-  });
+  /* Navigation is handled by an isolated script below so animation errors cannot disable it. */
 
   /* header + booking bar */
   var hd = document.getElementById('hd'), bb = document.getElementById('bb'), last = 0;
@@ -574,6 +530,80 @@ addEventListener("DOMContentLoaded",function(){
     var f = document.getElementById('tlf'); if (f) f.style.transform = 'none';
   }
 });
+</script>
+<style id="navigation-hotfix">
+  html { scroll-padding-top: 92px; }
+  section[id] { scroll-margin-top: 92px; }
+  @media (max-width: 899px) {
+    html { scroll-padding-top: 70px; }
+    section[id] { scroll-margin-top: 70px; }
+  }
+  @media (min-width: 900px) {
+    .hd nav { display: flex !important; }
+    .hd .mb, .ov { display: none !important; }
+  }
+</style>
+<script id="navigation-controller">
+(function () {
+  var root = document.documentElement;
+  var header = document.getElementById('hd');
+  var menuButton = document.getElementById('mb');
+
+  function closeMenu() {
+    root.classList.remove('menu-open');
+    if (menuButton) menuButton.setAttribute('aria-expanded', 'false');
+  }
+
+  if (menuButton) {
+    menuButton.type = 'button';
+    menuButton.setAttribute('aria-controls', 'ov');
+    menuButton.setAttribute('aria-expanded', 'false');
+    menuButton.addEventListener('click', function (event) {
+      event.preventDefault();
+      var opened = !root.classList.contains('menu-open');
+      root.classList.toggle('menu-open', opened);
+      menuButton.setAttribute('aria-expanded', String(opened));
+    });
+  }
+
+  // Run in capture phase, independently of GSAP/Lenis and other page scripts.
+  document.addEventListener('click', function (event) {
+    var link = event.target && event.target.closest
+      ? event.target.closest('.hd nav a, .ov a, .hd .bk, .bb a, .nm')
+      : null;
+    if (!link) return;
+
+    var href = link.getAttribute('href') || '';
+    if (href.length < 2 || href.charAt(0) !== '#') return;
+
+    var target = document.getElementById(href.slice(1));
+    if (!target) return;
+
+    event.preventDefault();
+    closeMenu();
+
+    var offset = href === '#top' ? 0 : ((header && header.offsetHeight) || 0) + 12;
+    var top = Math.max(0, window.pageYOffset + target.getBoundingClientRect().top - offset);
+
+    if (window.__doctorPortfolioLenis && typeof window.__doctorPortfolioLenis.scrollTo === 'function') {
+      try {
+        window.__doctorPortfolioLenis.scrollTo(top, { duration: 0.9 });
+      } catch (error) {
+        window.scrollTo({ top: top, behavior: 'smooth' });
+      }
+    } else {
+      window.scrollTo({ top: top, behavior: 'smooth' });
+    }
+
+    if (window.history && window.history.replaceState) {
+      window.history.replaceState(null, '', href);
+    }
+  }, true);
+
+  document.addEventListener('keydown', function (event) {
+    if (event.key === 'Escape') closeMenu();
+  });
+})();
 </script>
 <script>document.addEventListener('click',e=>{if(e.target.closest('a[href="#demo"]'))e.preventDefault()});</script>
 
