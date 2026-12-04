@@ -408,6 +408,7 @@ html[lang=en] .big{letter-spacing:-.01em}
 <script defer="" src="assets/lenis.min.js"></script>
 <script>
 addEventListener("DOMContentLoaded",function(){
+  var html = document.documentElement;
   var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   var desk = function(){ return innerWidth >= 900; };
   var AR = '٠١٢٣٤٥٦٧٨٩', ar = function(n){ return document.documentElement.lang === 'en' ? String(n) : String(n).replace(/\d/g, function(d){ return AR[d]; }); };
