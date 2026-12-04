@@ -1,6 +1,6 @@
 {
   "source_page": "https://mohammedaliweb.com/demo/doctor/",
-  "generated_at_utc": "2026-12-04T11:53:34Z",
+  "generated_at_utc": "2026-12-04T11:54:01Z",
   "assets": {
     "assets/fonts/rakkas-400-arabic.woff2": {
       "source": "https://mohammedaliweb.com/demo/doctor/assets/fonts/rakkas-400-arabic.woff2",
@@ -8,23 +8,17 @@
       "sha256": "01ac7bf284ff135d9df19312dfdead024b3b27ddb7452ef6471f6cfcf9994e51",
       "content_type": "font/woff2"
     },
-    "img/fake-suit-cut.webp": {
-      "source": "https://mohammedaliweb.com/demo/doctor/img/fake-suit-cut.webp",
-      "bytes": 78212,
-      "sha256": "d3f38a4349c8a8d4b3230dcf788677524e1b2d8d55894e2cb63ba04a2c06d56d",
-      "content_type": "image/webp"
+    "img/dental-microscope-hero.svg": {
+      "source": "https://mohammedaliweb.com/demo/doctor/img/dental-microscope-hero.svg",
+      "bytes": 3351,
+      "sha256": "6da641abcca9e575ab5ee83badf40e1e1bc479d523912e82ce99838bb7030593",
+      "content_type": "image/svg+xml"
     },
     "assets/fonts.css": {
       "source": "https://mohammedaliweb.com/demo/doctor/assets/fonts.css",
       "bytes": 4691,
       "sha256": "40ad51918161617ffd1cd85f4e38f63e130ece75179a7c6d71d6921605afb742",
       "content_type": "text/css"
-    },
-    "img/dental-microscope-hero.svg": {
-      "source": "https://mohammedaliweb.com/demo/doctor/img/dental-microscope-hero.svg",
-      "bytes": 3351,
-      "sha256": "6da641abcca9e575ab5ee83badf40e1e1bc479d523912e82ce99838bb7030593",
-      "content_type": "image/svg+xml"
     },
     "img/dental-microscope-feature.svg": {
       "source": "https://mohammedaliweb.com/demo/doctor/img/dental-microscope-feature.svg",
